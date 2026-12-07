@@ -1,0 +1,158 @@
+{
+  "source_text": "Hello , I am Rahul -I scored 95 marks in NLP - I love python and machine learning .",
+  "total_sentences": 3,
+  "pipeline_stages": [
+    "1. Signal Extraction",
+    "2. Text Cleaning",
+    "3. Word Tokenization"
+  ],
+  "sentences_processed": [
+    {
+      "sentence_id": 1,
+      "stage_0_raw": "Hello , I am Rahul",
+      "stage_1_extraction": {
+        "sentence_id": 1,
+        "raw_sentence": "Hello , I am Rahul",
+        "greetings": [
+          "Hello"
+        ],
+        "names": [
+          "Rahul"
+        ],
+        "numerical_metrics": [],
+        "subjects_and_topics": [],
+        "sentiment_indicators": [],
+        "skills_and_technologies": []
+      },
+      "stage_2_cleaning": "Hello, I am Rahul",
+      "stage_3_tokenization": {
+        "all_tokens_with_punctuation": [
+          "Hello",
+          ",",
+          "I",
+          "am",
+          "Rahul"
+        ],
+        "word_tokens": [
+          "Hello",
+          "I",
+          "am",
+          "Rahul"
+        ],
+        "lowercase_tokens": [
+          "hello",
+          "i",
+          "am",
+          "rahul"
+        ],
+        "compound_phrases": [],
+        "token_count": 4
+      }
+    },
+    {
+      "sentence_id": 2,
+      "stage_0_raw": "I scored 95 marks in NLP",
+      "stage_1_extraction": {
+        "sentence_id": 2,
+        "raw_sentence": "I scored 95 marks in NLP",
+        "greetings": [],
+        "names": [],
+        "numerical_metrics": [
+          {
+            "value": 95,
+            "unit": "marks",
+            "raw_span": "95 marks"
+          }
+        ],
+        "subjects_and_topics": [
+          "NLP"
+        ],
+        "sentiment_indicators": [],
+        "skills_and_technologies": [
+          "Nlp"
+        ]
+      },
+      "stage_2_cleaning": "I scored 95 marks in NLP",
+      "stage_3_tokenization": {
+        "all_tokens_with_punctuation": [
+          "I",
+          "scored",
+          "95",
+          "marks",
+          "in",
+          "NLP"
+        ],
+        "word_tokens": [
+          "I",
+          "scored",
+          "95",
+          "marks",
+          "in",
+          "NLP"
+        ],
+        "lowercase_tokens": [
+          "i",
+          "scored",
+          "95",
+          "marks",
+          "in",
+          "nlp"
+        ],
+        "compound_phrases": [],
+        "token_count": 6
+      }
+    },
+    {
+      "sentence_id": 3,
+      "stage_0_raw": "I love python and machine learning",
+      "stage_1_extraction": {
+        "sentence_id": 3,
+        "raw_sentence": "I love python and machine learning",
+        "greetings": [],
+        "names": [],
+        "numerical_metrics": [],
+        "subjects_and_topics": [
+          "Machine Learning"
+        ],
+        "sentiment_indicators": [
+          "love"
+        ],
+        "skills_and_technologies": [
+          "Python",
+          "Machine Learning"
+        ]
+      },
+      "stage_2_cleaning": "I love python and machine learning",
+      "stage_3_tokenization": {
+        "all_tokens_with_punctuation": [
+          "I",
+          "love",
+          "python",
+          "and",
+          "machine",
+          "learning"
+        ],
+        "word_tokens": [
+          "I",
+          "love",
+          "python",
+          "and",
+          "machine",
+          "learning"
+        ],
+        "lowercase_tokens": [
+          "i",
+          "love",
+          "python",
+          "and",
+          "machine",
+          "learning"
+        ],
+        "compound_phrases": [
+          "machine learning"
+        ],
+        "token_count": 6
+      }
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+[
+  {
+    "query": "minimum grade for CS340",
+    "gold_id": "FAQ_0040",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "room BC-199 BIO210",
+    "gold_id": "FAQ_0065",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "room EW-410 CHEM210",
+    "gold_id": "FAQ_0058",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form SA-183",
+    "gold_id": "FAQ_0223",
+    "stratum": "entity",
+    "category": "Campus Life"
+  },
+  {
+    "query": "Form HS-01",
+    "gold_id": "FAQ_0021",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "Node-313",
+    "gold_id": "FAQ_0353",
+    "stratum": "entity",
+    "category": "IT Services"
+  },
+  {
+    "query": "can I take STAT401 without STAT310",
+    "gold_id": "FAQ_0111",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "CS102 prerequisite",
+    "gold_id": "FAQ_0036",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "PSY450 prerequisite",
+    "gold_id": "FAQ_0119",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take HIST250 without HIST210",
+    "gold_id": "FAQ_0087",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form BR-258",
+    "gold_id": "FAQ_0298",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "EB-204 operating systems lab",
+    "gold_id": "FAQ_0003",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "PHYS210 prerequisite",
+    "gold_id": "FAQ_0051",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "BUS340 prerequisite",
+    "gold_id": "FAQ_0124",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "CS201 prerequisite",
+    "gold_id": "FAQ_0002",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Node-201",
+    "gold_id": "FAQ_0241",
+    "stratum": "entity",
+    "category": "IT Services"
+  },
+  {
+    "query": "minimum grade for BIO310",
+    "gold_id": "FAQ_0067",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "MATH102 prerequisite",
+    "gold_id": "FAQ_0043",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take ENG210 without ENG102",
+    "gold_id": "FAQ_0079",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form I-20",
+    "gold_id": "FAQ_0025",
+    "stratum": "entity",
+    "category": "International"
+  },
+  {
+    "query": "minimum grade for PSY210",
+    "gold_id": "FAQ_0114",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "BIO105 prerequisite",
+    "gold_id": "FAQ_0006",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-342",
+    "gold_id": "FAQ_0382",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "STAT110 for ECON210",
+    "gold_id": "FAQ_0007",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "minimum grade for BIO102",
+    "gold_id": "FAQ_0064",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "MECH340 prerequisite",
+    "gold_id": "FAQ_0096",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "minimum grade for CS250",
+    "gold_id": "FAQ_0038",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "AP score for MATH201",
+    "gold_id": "FAQ_0004",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-422",
+    "gold_id": "FAQ_0462",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-254",
+    "gold_id": "FAQ_0294",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form CPT-02",
+    "gold_id": "FAQ_0026",
+    "stratum": "entity",
+    "category": "International"
+  },
+  {
+    "query": "housing cancellation",
+    "gold_id": "FAQ_0022",
+    "stratum": "short",
+    "category": "Housing"
+  },
+  {
+    "query": "ethics renewal",
+    "gold_id": "FAQ_0405",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "vaccine records",
+    "gold_id": "FAQ_0033",
+    "stratum": "short",
+    "category": "Health Services"
+  },
+  {
+    "query": "enviro archives",
+    "gold_id": "FAQ_0260",
+    "stratum": "short",
+    "category": "Library"
+  },
+  {
+    "query": "study room",
+    "gold_id": "FAQ_0031",
+    "stratum": "short",
+    "category": "Library"
+  },
+  {
+    "query": "refund",
+    "gold_id": "FAQ_0015",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "music renewal",
+    "gold_id": "FAQ_0421",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "installments",
+    "gold_id": "FAQ_0014",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "credit overload",
+    "gold_id": "FAQ_0012",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "free software",
+    "gold_id": "FAQ_0029",
+    "stratum": "short",
+    "category": "IT Services"
+  },
+  {
+    "query": "MATLAB license",
+    "gold_id": "FAQ_0029",
+    "stratum": "short",
+    "category": "IT Services"
+  },
+  {
+    "query": "official transcript",
+    "gold_id": "FAQ_0010",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "password reset",
+    "gold_id": "FAQ_0028",
+    "stratum": "short",
+    "category": "IT Services"
+  },
+  {
+    "query": "global club",
+    "gold_id": "FAQ_0223",
+    "stratum": "short",
+    "category": "Campus Life"
+  },
+  {
+    "query": "silent floor",
+    "gold_id": "FAQ_0031",
+    "stratum": "short",
+    "category": "Library"
+  },
+  {
+    "query": "what is the school code and cutoff date for federal aid",
+    "gold_id": "FAQ_0018",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "why is there a medical hold blocking my class sign up",
+    "gold_id": "FAQ_0033",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "how do I defer tuition",
+    "gold_id": "FAQ_0014",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "how much money do I get back if I drop out in week two",
+    "gold_id": "FAQ_0015",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "what GPA keeps my Geology grant active next year",
+    "gold_id": "FAQ_0509",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "when can international graduates apply for 12 month US work authorization",
+    "gold_id": "FAQ_0027",
+    "stratum": "natural",
+    "category": "International"
+  },
+  {
+    "query": "post graduation work permit filing window",
+    "gold_id": "FAQ_0027",
+    "stratum": "natural",
+    "category": "International"
+  },
+  {
+    "query": "where do teaching assistants get their annual wage statement",
+    "gold_id": "FAQ_0017",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "what GPA keeps my STEM Leadership grant active next year",
+    "gold_id": "FAQ_0149",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "when is the last day to leave a class without a W on my record",
+    "gold_id": "FAQ_0008",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "how do I cancel my campus room booking without losing full fees",
+    "gold_id": "FAQ_0022",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "can I switch to a cheaper food plan after classes begin",
+    "gold_id": "FAQ_0023",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "how to commute from home instead of staying in a dorm",
+    "gold_id": "FAQ_0021",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "financial aid verification document upload",
+    "gold_id": "FAQ_0018",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "do freshmen have to live in campus housing",
+    "gold_id": "FAQ_0021",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "how to request GPU or server access for Biomedical projects",
+    "gold_id": "FAQ_0209",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "can students stay in Graphic Design dorms over winter vacation",
+    "gold_id": "FAQ_0418",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "what GPA keeps my First-Generation grant active next year",
+    "gold_id": "FAQ_0165",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "do biology majors have to take a separate lab with cellular bio",
+    "gold_id": "FAQ_0006",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "how can I contest an unfair final mark in a course",
+    "gold_id": "FAQ_0011",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "consequences of falling under a 2.0 average",
+    "gold_id": "FAQ_0009",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can students stay in Marine Biology dorms over winter vacation",
+    "gold_id": "FAQ_0394",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "how to report a leaking pipe in student housing",
+    "gold_id": "FAQ_0024",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "is calculus one required for introductory mechanics",
+    "gold_id": "FAQ_0005",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "where do I download my annual tuition tax statement",
+    "gold_id": "FAQ_0016",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "how do I order a certified copy of my grades",
+    "gold_id": "FAQ_0010",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  }
+]

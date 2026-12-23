@@ -1,0 +1,3122 @@
+[
+  {
+    "id": "FAQ_0001",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for CS101: Introduction to Programming",
+    "answer": "Students enrolling in CS101 must have completed MATH100 or placed into College Algebra via the departmental placement exam. No prior coding experience is required for CS101."
+  },
+  {
+    "id": "FAQ_0002",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for CS201: Data Structures and Algorithms",
+    "answer": "Enrollment in CS201 requires a minimum grade of C in CS101 and concurrent or prior completion of MATH141 (Discrete Mathematics). Override requests require instructor approval."
+  },
+  {
+    "id": "FAQ_0003",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for CS305: Operating Systems",
+    "answer": "CS305 requires passing CS201 and CS220 (Computer Architecture) with a grade of C or better. Lab sections meet in Engineering Block Room EB-204."
+  },
+  {
+    "id": "FAQ_0004",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for MATH201: Multivariable Calculus",
+    "answer": "Students must earn at least a C- in MATH102 (Calculus II) or hold an AP Calculus BC score of 4 or higher before registering for MATH201."
+  },
+  {
+    "id": "FAQ_0005",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for PHYS150: Mechanics and Thermodynamics",
+    "answer": "PHYS150 requires prior completion of MATH101 (Calculus I) with a C or higher. Laboratory sessions are conducted in Science Hall SH-112."
+  },
+  {
+    "id": "FAQ_0006",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for BIO105: Cellular Biology",
+    "answer": "BIO105 requires high school chemistry or CHEM100. Students majoring in biomedical sciences must also register for the companion lab BIO105L."
+  },
+  {
+    "id": "FAQ_0007",
+    "category": "Academic Regulations",
+    "title": "Prerequisites for ECON210: Intermediate Macroeconomics",
+    "answer": "ECON210 requires completion of ECON101 (Microeconomics) and ECON102 (Macroeconomics) along with MATH101 or STAT110."
+  },
+  {
+    "id": "FAQ_0008",
+    "category": "Academic Regulations",
+    "title": "Course Add/Drop Period and Withdrawal Deadlines",
+    "answer": "Students may add or drop courses without transcript notation during the first 10 instructional days of the semester. Withdrawals after Day 10 and before Week 9 receive a W grade on the academic transcript."
+  },
+  {
+    "id": "FAQ_0009",
+    "category": "Academic Regulations",
+    "title": "Academic Probation and Minimum GPA Standing",
+    "answer": "Undergraduate students whose cumulative GPA falls below 2.00 at the end of any regular term are placed on academic probation. Two consecutive terms below 2.00 may result in academic suspension."
+  },
+  {
+    "id": "FAQ_0010",
+    "category": "Academic Regulations",
+    "title": "Official Academic Transcript Request Procedure",
+    "answer": "Official electronic and sealed paper transcripts can be ordered through the Registrar Portal. Electronic transcripts are delivered within 24 hours for a $10 processing fee."
+  },
+  {
+    "id": "FAQ_0011",
+    "category": "Academic Regulations",
+    "title": "Grade Appeal and Re-evaluation Policy",
+    "answer": "Students who believe a final course grade was assigned in error must first consult the instructor within 10 business days of grade posting, and may subsequently submit Form AA-12 to the Department Chair."
+  },
+  {
+    "id": "FAQ_0012",
+    "category": "Academic Regulations",
+    "title": "Course Overload Permission Above 18 Credits",
+    "answer": "Full-time undergraduates wishing to enroll in more than 18 credit hours per semester must hold a cumulative GPA of 3.25 or higher and submit Form REG-08 to the Dean's Office."
+  },
+  {
+    "id": "FAQ_0013",
+    "category": "Academic Regulations",
+    "title": "Final Exam Conflict and Rescheduling Rules",
+    "answer": "Students scheduled for three or more final examinations within a 24-hour window may request an alternate exam time using Form EX-04 at least two weeks before finals begin."
+  },
+  {
+    "id": "FAQ_0014",
+    "category": "Financial Aid",
+    "title": "Installment Payment Plans for Semester Fees",
+    "answer": "Eligible students may defer up to 75% of semester tuition into four monthly installments through the Bursar Portal. A one-time $35 enrollment fee applies, and the first 25% down payment is due before classes start."
+  },
+  {
+    "id": "FAQ_0015",
+    "category": "Financial Aid",
+    "title": "Tuition Refund Schedule After Course Withdrawal",
+    "answer": "Students dropping courses receive a 100% tuition refund during Week 1, 75% during Week 2, 50% during Week 3, and 0% refund from Week 4 onward. Refunds are credited to the original payment method within 14 business days."
+  },
+  {
+    "id": "FAQ_0016",
+    "category": "Financial Aid",
+    "title": "Form 1098-T Tuition Statement for Tax Filing",
+    "answer": "Form 1098-T summarizes qualified tuition and related expenses paid during the calendar year for IRS education tax credits. Electronic copies are downloadable from the Student Accounts Portal by January 31."
+  },
+  {
+    "id": "FAQ_0017",
+    "category": "Financial Aid",
+    "title": "Form W-2 Wage and Tax Statement for Student Employees",
+    "answer": "On-campus student workers, teaching assistants, and research assistants receive Form W-2 from Payroll Services in Administration Building Room AD-110 or online via Workday by January 31."
+  },
+  {
+    "id": "FAQ_0018",
+    "category": "Financial Aid",
+    "title": "FAFSA Priority Deadline and Financial Aid Verification",
+    "answer": "To receive maximum consideration for institutional grants and work-study awards, students must submit the FAFSA using school code 003745 by March 1. Selected students must upload tax transcripts for verification."
+  },
+  {
+    "id": "FAQ_0019",
+    "category": "Financial Aid",
+    "title": "Late Payment Penalties and Registration Holds",
+    "answer": "Accounts with unpaid balances after the published due date incur a $75 late fee and a Bursar financial hold, which prevents adding courses, viewing grades, or ordering official transcripts."
+  },
+  {
+    "id": "FAQ_0020",
+    "category": "Financial Aid",
+    "title": "Emergency Short-Term Student Loan Program",
+    "answer": "Degree-seeking students facing unexpected financial hardship may apply for an interest-free emergency loan of up to $1,000 through Financial Aid Office Room FA-205, repayable within 90 days."
+  },
+  {
+    "id": "FAQ_0021",
+    "category": "Housing",
+    "title": "Freshman On-Campus Residency Requirement and Exemptions",
+    "answer": "All first-year undergraduates under age 21 are required to reside in university residence halls. Exemptions are granted only to students living with parents within 30 miles via Form HS-01."
+  },
+  {
+    "id": "FAQ_0022",
+    "category": "Housing",
+    "title": "Residence Hall Contract Cancellation and Room Deposit",
+    "answer": "Students cancelling their housing contract before July 1 forfeit only the $150 application fee. Cancellations after move-in require approved withdrawal or graduation and incur a prorated termination charge."
+  },
+  {
+    "id": "FAQ_0023",
+    "category": "Housing",
+    "title": "Meal Plan Changes and Dining Dollars Rollover",
+    "answer": "Students may downgrade or upgrade their semester meal plan during the first two weeks of classes via the Housing Portal. Unused Dining Dollars roll over from Fall to Spring but expire at the end of Spring."
+  },
+  {
+    "id": "FAQ_0024",
+    "category": "Housing",
+    "title": "Maintenance Requests for Dormitories and Campus Apartments",
+    "answer": "Non-emergency plumbing, electrical, or HVAC issues in residence halls should be submitted through the FixIt Facilities Portal. Urgent after-hours emergencies should be reported to Facilities Desk at Hall H-01."
+  },
+  {
+    "id": "FAQ_0025",
+    "category": "International",
+    "title": "Form I-20 Issuance and Visa Renewal Support",
+    "answer": "Admitted F-1 international students receive Form I-20 after submitting financial certification and passport copies to the Office of Global Services in Building GS-301."
+  },
+  {
+    "id": "FAQ_0026",
+    "category": "International",
+    "title": "Curricular Practical Training (CPT) Authorization for Internships",
+    "answer": "F-1 students seeking off-campus internships must complete two full-time semesters and obtain CPT authorization on Form I-20 before starting work. Submit the offer letter and Form CPT-02 at least 10 days prior."
+  },
+  {
+    "id": "FAQ_0027",
+    "category": "International",
+    "title": "Optional Practical Training (OPT) Application Timeline",
+    "answer": "Graduating F-1 students may apply for post-completion OPT up to 90 days before their program end date and no later than 60 days after graduation, following an mandatory advising session."
+  },
+  {
+    "id": "FAQ_0028",
+    "category": "IT Services",
+    "title": "Campus Wi-Fi (Eduroam) Setup and MFA Password Reset",
+    "answer": "Connect to Eduroam using your full university email address and portal password. For locked accounts or Duo Two-Factor Authentication resets, visit the IT Helpdesk in Library Room LB-102 with a photo ID."
+  },
+  {
+    "id": "FAQ_0029",
+    "category": "IT Services",
+    "title": "Free Student Software Licenses (MATLAB, Office 365, Adobe)",
+    "answer": "Enrolled students receive complimentary access to Microsoft 365, MATLAB Campus-Wide License, and discounted Adobe Creative Cloud through the Campus Software Store using single sign-on."
+  },
+  {
+    "id": "FAQ_0030",
+    "category": "Library",
+    "title": "Library Book Loan Periods, Renewals, and Interlibrary Loan",
+    "answer": "Undergraduates may borrow up to 25 circulating books for 28 days with up to three online renewals. Items unavailable locally can be requested free of charge through Interlibrary Loan (ILL)."
+  },
+  {
+    "id": "FAQ_0031",
+    "category": "Library",
+    "title": "24/7 Study Room Reservations and Quiet Zones",
+    "answer": "Group study rooms in Central Library Levels 2 and 3 can be booked up to 7 days in advance for 2-hour blocks via LibCal. Level 4 is designated as a strict silent study floor."
+  },
+  {
+    "id": "FAQ_0032",
+    "category": "Health Services",
+    "title": "Mandatory Student Health Insurance Waiver (Form SH-09)",
+    "answer": "Full-time students are automatically billed for the University Student Health Plan unless they submit proof of comparable private coverage via Form SH-09 before September 15."
+  },
+  {
+    "id": "FAQ_0033",
+    "category": "Health Services",
+    "title": "Immunization Records and MMR Vaccine Hold",
+    "answer": "All incoming students must upload proof of two MMR doses and meningitis vaccination to the Wellness Portal prior to orientation; missing records trigger a registration hold."
+  },
+  {
+    "id": "FAQ_0034",
+    "category": "Campus Life",
+    "title": "Student Parking Permits and Shuttle Bus Routes",
+    "answer": "Commuter and resident parking decals are sold online by semester zone via Parking Services (Building PK-12). Campus shuttle buses run every 10 minutes between Lot C and the Academic Quad."
+  },
+  {
+    "id": "FAQ_0035",
+    "category": "Campus Life",
+    "title": "Replacement Student ID Card Fee and Lost Card Reporting",
+    "answer": "Lost or stolen campus ID cards must be deactivated immediately in the Card Portal to protect dining funds. Replacement cards are issued at Student Union SU-105 for a $20 fee."
+  },
+  {
+    "id": "FAQ_0036",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS102: Foundations II",
+    "answer": "To enroll in CS102 (Computer Science - Foundations II), students must pass CS101 with a minimum grade of C-. Lectures and lab tutorials are held in A-113. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0037",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS210: Intermediate Theory",
+    "answer": "To enroll in CS210 (Computer Science - Intermediate Theory), students must pass CS102 with a minimum grade of C. Lectures and lab tutorials are held in EW-226. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0038",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS250: Applied Methods",
+    "answer": "To enroll in CS250 (Computer Science - Applied Methods), students must pass CS210 with a minimum grade of C. Lectures and lab tutorials are held in SB-172. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0039",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS310: Advanced Seminar",
+    "answer": "To enroll in CS310 (Computer Science - Advanced Seminar), students must pass CS250 with a minimum grade of B-. Lectures and lab tutorials are held in A-447. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0040",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS340: Systems Design",
+    "answer": "To enroll in CS340 (Computer Science - Systems Design), students must pass CS250 with a minimum grade of C+. Lectures and lab tutorials are held in BC-145. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0041",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS401: Senior Capstone I",
+    "answer": "To enroll in CS401 (Computer Science - Senior Capstone I), students must pass CS310 with a minimum grade of C. Lectures and lab tutorials are held in BC-317. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0042",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CS450: Research Thesis",
+    "answer": "To enroll in CS450 (Computer Science - Research Thesis), students must pass CS401 with a minimum grade of B. Lectures and lab tutorials are held in A-116. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0043",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH102: Foundations II",
+    "answer": "To enroll in MATH102 (Mathematics - Foundations II), students must pass MATH101 with a minimum grade of C-. Lectures and lab tutorials are held in A-212. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0044",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH210: Intermediate Theory",
+    "answer": "To enroll in MATH210 (Mathematics - Intermediate Theory), students must pass MATH102 with a minimum grade of C. Lectures and lab tutorials are held in SB-359. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0045",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH250: Applied Methods",
+    "answer": "To enroll in MATH250 (Mathematics - Applied Methods), students must pass MATH210 with a minimum grade of C. Lectures and lab tutorials are held in BC-114. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0046",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH310: Advanced Seminar",
+    "answer": "To enroll in MATH310 (Mathematics - Advanced Seminar), students must pass MATH250 with a minimum grade of B-. Lectures and lab tutorials are held in BC-202. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0047",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH340: Systems Design",
+    "answer": "To enroll in MATH340 (Mathematics - Systems Design), students must pass MATH250 with a minimum grade of C+. Lectures and lab tutorials are held in BC-315. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0048",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH401: Senior Capstone I",
+    "answer": "To enroll in MATH401 (Mathematics - Senior Capstone I), students must pass MATH310 with a minimum grade of C. Lectures and lab tutorials are held in SB-330. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0049",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MATH450: Research Thesis",
+    "answer": "To enroll in MATH450 (Mathematics - Research Thesis), students must pass MATH401 with a minimum grade of B. Lectures and lab tutorials are held in BC-243. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0050",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS102: Foundations II",
+    "answer": "To enroll in PHYS102 (Physics - Foundations II), students must pass PHYS101 with a minimum grade of C-. Lectures and lab tutorials are held in A-489. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0051",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS210: Intermediate Theory",
+    "answer": "To enroll in PHYS210 (Physics - Intermediate Theory), students must pass PHYS102 with a minimum grade of C. Lectures and lab tutorials are held in SB-458. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0052",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS250: Applied Methods",
+    "answer": "To enroll in PHYS250 (Physics - Applied Methods), students must pass PHYS210 with a minimum grade of C. Lectures and lab tutorials are held in LA-275. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0053",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS310: Advanced Seminar",
+    "answer": "To enroll in PHYS310 (Physics - Advanced Seminar), students must pass PHYS250 with a minimum grade of B-. Lectures and lab tutorials are held in EW-180. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0054",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS340: Systems Design",
+    "answer": "To enroll in PHYS340 (Physics - Systems Design), students must pass PHYS250 with a minimum grade of C+. Lectures and lab tutorials are held in SB-491. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0055",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS401: Senior Capstone I",
+    "answer": "To enroll in PHYS401 (Physics - Senior Capstone I), students must pass PHYS310 with a minimum grade of C. Lectures and lab tutorials are held in EW-153. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0056",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PHYS450: Research Thesis",
+    "answer": "To enroll in PHYS450 (Physics - Research Thesis), students must pass PHYS401 with a minimum grade of B. Lectures and lab tutorials are held in A-295. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0057",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM102: Foundations II",
+    "answer": "To enroll in CHEM102 (Chemistry - Foundations II), students must pass CHEM101 with a minimum grade of C-. Lectures and lab tutorials are held in A-284. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0058",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM210: Intermediate Theory",
+    "answer": "To enroll in CHEM210 (Chemistry - Intermediate Theory), students must pass CHEM102 with a minimum grade of C. Lectures and lab tutorials are held in EW-410. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0059",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM250: Applied Methods",
+    "answer": "To enroll in CHEM250 (Chemistry - Applied Methods), students must pass CHEM210 with a minimum grade of C. Lectures and lab tutorials are held in EW-123. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0060",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM310: Advanced Seminar",
+    "answer": "To enroll in CHEM310 (Chemistry - Advanced Seminar), students must pass CHEM250 with a minimum grade of B-. Lectures and lab tutorials are held in LA-375. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0061",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM340: Systems Design",
+    "answer": "To enroll in CHEM340 (Chemistry - Systems Design), students must pass CHEM250 with a minimum grade of C+. Lectures and lab tutorials are held in A-294. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0062",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM401: Senior Capstone I",
+    "answer": "To enroll in CHEM401 (Chemistry - Senior Capstone I), students must pass CHEM310 with a minimum grade of C. Lectures and lab tutorials are held in A-383. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0063",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for CHEM450: Research Thesis",
+    "answer": "To enroll in CHEM450 (Chemistry - Research Thesis), students must pass CHEM401 with a minimum grade of B. Lectures and lab tutorials are held in EW-422. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0064",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO102: Foundations II",
+    "answer": "To enroll in BIO102 (Biology - Foundations II), students must pass BIO101 with a minimum grade of C-. Lectures and lab tutorials are held in BC-286. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0065",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO210: Intermediate Theory",
+    "answer": "To enroll in BIO210 (Biology - Intermediate Theory), students must pass BIO102 with a minimum grade of C. Lectures and lab tutorials are held in BC-199. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0066",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO250: Applied Methods",
+    "answer": "To enroll in BIO250 (Biology - Applied Methods), students must pass BIO210 with a minimum grade of C. Lectures and lab tutorials are held in A-124. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0067",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO310: Advanced Seminar",
+    "answer": "To enroll in BIO310 (Biology - Advanced Seminar), students must pass BIO250 with a minimum grade of B-. Lectures and lab tutorials are held in SB-496. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0068",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO340: Systems Design",
+    "answer": "To enroll in BIO340 (Biology - Systems Design), students must pass BIO250 with a minimum grade of C+. Lectures and lab tutorials are held in EW-141. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0069",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO401: Senior Capstone I",
+    "answer": "To enroll in BIO401 (Biology - Senior Capstone I), students must pass BIO310 with a minimum grade of C. Lectures and lab tutorials are held in SB-152. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0070",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BIO450: Research Thesis",
+    "answer": "To enroll in BIO450 (Biology - Research Thesis), students must pass BIO401 with a minimum grade of B. Lectures and lab tutorials are held in LA-243. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0071",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON102: Foundations II",
+    "answer": "To enroll in ECON102 (Economics - Foundations II), students must pass ECON101 with a minimum grade of C-. Lectures and lab tutorials are held in LA-426. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0072",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON210: Intermediate Theory",
+    "answer": "To enroll in ECON210 (Economics - Intermediate Theory), students must pass ECON102 with a minimum grade of C. Lectures and lab tutorials are held in EW-184. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0073",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON250: Applied Methods",
+    "answer": "To enroll in ECON250 (Economics - Applied Methods), students must pass ECON210 with a minimum grade of C. Lectures and lab tutorials are held in EW-282. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0074",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON310: Advanced Seminar",
+    "answer": "To enroll in ECON310 (Economics - Advanced Seminar), students must pass ECON250 with a minimum grade of B-. Lectures and lab tutorials are held in SB-444. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0075",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON340: Systems Design",
+    "answer": "To enroll in ECON340 (Economics - Systems Design), students must pass ECON250 with a minimum grade of C+. Lectures and lab tutorials are held in EW-460. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0076",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON401: Senior Capstone I",
+    "answer": "To enroll in ECON401 (Economics - Senior Capstone I), students must pass ECON310 with a minimum grade of C. Lectures and lab tutorials are held in A-412. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0077",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECON450: Research Thesis",
+    "answer": "To enroll in ECON450 (Economics - Research Thesis), students must pass ECON401 with a minimum grade of B. Lectures and lab tutorials are held in SB-374. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0078",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG102: Foundations II",
+    "answer": "To enroll in ENG102 (English Literature - Foundations II), students must pass ENG101 with a minimum grade of C-. Lectures and lab tutorials are held in SB-184. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0079",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG210: Intermediate Theory",
+    "answer": "To enroll in ENG210 (English Literature - Intermediate Theory), students must pass ENG102 with a minimum grade of C. Lectures and lab tutorials are held in LA-295. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0080",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG250: Applied Methods",
+    "answer": "To enroll in ENG250 (English Literature - Applied Methods), students must pass ENG210 with a minimum grade of C. Lectures and lab tutorials are held in EW-428. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0081",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG310: Advanced Seminar",
+    "answer": "To enroll in ENG310 (English Literature - Advanced Seminar), students must pass ENG250 with a minimum grade of B-. Lectures and lab tutorials are held in BC-213. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0082",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG340: Systems Design",
+    "answer": "To enroll in ENG340 (English Literature - Systems Design), students must pass ENG250 with a minimum grade of C+. Lectures and lab tutorials are held in EW-494. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0083",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG401: Senior Capstone I",
+    "answer": "To enroll in ENG401 (English Literature - Senior Capstone I), students must pass ENG310 with a minimum grade of C. Lectures and lab tutorials are held in A-218. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0084",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ENG450: Research Thesis",
+    "answer": "To enroll in ENG450 (English Literature - Research Thesis), students must pass ENG401 with a minimum grade of B. Lectures and lab tutorials are held in A-262. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0085",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST102: Foundations II",
+    "answer": "To enroll in HIST102 (History - Foundations II), students must pass HIST101 with a minimum grade of C-. Lectures and lab tutorials are held in LA-238. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0086",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST210: Intermediate Theory",
+    "answer": "To enroll in HIST210 (History - Intermediate Theory), students must pass HIST102 with a minimum grade of C. Lectures and lab tutorials are held in A-209. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0087",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST250: Applied Methods",
+    "answer": "To enroll in HIST250 (History - Applied Methods), students must pass HIST210 with a minimum grade of C. Lectures and lab tutorials are held in BC-468. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0088",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST310: Advanced Seminar",
+    "answer": "To enroll in HIST310 (History - Advanced Seminar), students must pass HIST250 with a minimum grade of B-. Lectures and lab tutorials are held in EW-209. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0089",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST340: Systems Design",
+    "answer": "To enroll in HIST340 (History - Systems Design), students must pass HIST250 with a minimum grade of C+. Lectures and lab tutorials are held in LA-303. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0090",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST401: Senior Capstone I",
+    "answer": "To enroll in HIST401 (History - Senior Capstone I), students must pass HIST310 with a minimum grade of C. Lectures and lab tutorials are held in LA-174. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0091",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for HIST450: Research Thesis",
+    "answer": "To enroll in HIST450 (History - Research Thesis), students must pass HIST401 with a minimum grade of B. Lectures and lab tutorials are held in EW-172. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0092",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH102: Foundations II",
+    "answer": "To enroll in MECH102 (Mechanical Engineering - Foundations II), students must pass MECH101 with a minimum grade of C-. Lectures and lab tutorials are held in SB-482. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0093",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH210: Intermediate Theory",
+    "answer": "To enroll in MECH210 (Mechanical Engineering - Intermediate Theory), students must pass MECH102 with a minimum grade of C. Lectures and lab tutorials are held in BC-376. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0094",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH250: Applied Methods",
+    "answer": "To enroll in MECH250 (Mechanical Engineering - Applied Methods), students must pass MECH210 with a minimum grade of C. Lectures and lab tutorials are held in EW-483. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0095",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH310: Advanced Seminar",
+    "answer": "To enroll in MECH310 (Mechanical Engineering - Advanced Seminar), students must pass MECH250 with a minimum grade of B-. Lectures and lab tutorials are held in BC-320. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0096",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH340: Systems Design",
+    "answer": "To enroll in MECH340 (Mechanical Engineering - Systems Design), students must pass MECH250 with a minimum grade of C+. Lectures and lab tutorials are held in BC-305. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0097",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH401: Senior Capstone I",
+    "answer": "To enroll in MECH401 (Mechanical Engineering - Senior Capstone I), students must pass MECH310 with a minimum grade of C. Lectures and lab tutorials are held in EW-213. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0098",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for MECH450: Research Thesis",
+    "answer": "To enroll in MECH450 (Mechanical Engineering - Research Thesis), students must pass MECH401 with a minimum grade of B. Lectures and lab tutorials are held in SB-361. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0099",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE102: Foundations II",
+    "answer": "To enroll in ECE102 (Electrical Engineering - Foundations II), students must pass ECE101 with a minimum grade of C-. Lectures and lab tutorials are held in LA-147. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0100",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE210: Intermediate Theory",
+    "answer": "To enroll in ECE210 (Electrical Engineering - Intermediate Theory), students must pass ECE102 with a minimum grade of C. Lectures and lab tutorials are held in A-157. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0101",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE250: Applied Methods",
+    "answer": "To enroll in ECE250 (Electrical Engineering - Applied Methods), students must pass ECE210 with a minimum grade of C. Lectures and lab tutorials are held in SB-422. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0102",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE310: Advanced Seminar",
+    "answer": "To enroll in ECE310 (Electrical Engineering - Advanced Seminar), students must pass ECE250 with a minimum grade of B-. Lectures and lab tutorials are held in SB-449. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0103",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE340: Systems Design",
+    "answer": "To enroll in ECE340 (Electrical Engineering - Systems Design), students must pass ECE250 with a minimum grade of C+. Lectures and lab tutorials are held in LA-406. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0104",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE401: Senior Capstone I",
+    "answer": "To enroll in ECE401 (Electrical Engineering - Senior Capstone I), students must pass ECE310 with a minimum grade of C. Lectures and lab tutorials are held in A-298. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0105",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ECE450: Research Thesis",
+    "answer": "To enroll in ECE450 (Electrical Engineering - Research Thesis), students must pass ECE401 with a minimum grade of B. Lectures and lab tutorials are held in LA-406. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0106",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT102: Foundations II",
+    "answer": "To enroll in STAT102 (Statistics - Foundations II), students must pass STAT101 with a minimum grade of C-. Lectures and lab tutorials are held in LA-371. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0107",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT210: Intermediate Theory",
+    "answer": "To enroll in STAT210 (Statistics - Intermediate Theory), students must pass STAT102 with a minimum grade of C. Lectures and lab tutorials are held in EW-384. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0108",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT250: Applied Methods",
+    "answer": "To enroll in STAT250 (Statistics - Applied Methods), students must pass STAT210 with a minimum grade of C. Lectures and lab tutorials are held in A-449. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0109",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT310: Advanced Seminar",
+    "answer": "To enroll in STAT310 (Statistics - Advanced Seminar), students must pass STAT250 with a minimum grade of B-. Lectures and lab tutorials are held in A-450. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0110",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT340: Systems Design",
+    "answer": "To enroll in STAT340 (Statistics - Systems Design), students must pass STAT250 with a minimum grade of C+. Lectures and lab tutorials are held in BC-485. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0111",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT401: Senior Capstone I",
+    "answer": "To enroll in STAT401 (Statistics - Senior Capstone I), students must pass STAT310 with a minimum grade of C. Lectures and lab tutorials are held in EW-494. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0112",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for STAT450: Research Thesis",
+    "answer": "To enroll in STAT450 (Statistics - Research Thesis), students must pass STAT401 with a minimum grade of B. Lectures and lab tutorials are held in EW-158. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0113",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY102: Foundations II",
+    "answer": "To enroll in PSY102 (Psychology - Foundations II), students must pass PSY101 with a minimum grade of C-. Lectures and lab tutorials are held in EW-323. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0114",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY210: Intermediate Theory",
+    "answer": "To enroll in PSY210 (Psychology - Intermediate Theory), students must pass PSY102 with a minimum grade of C. Lectures and lab tutorials are held in SB-333. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0115",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY250: Applied Methods",
+    "answer": "To enroll in PSY250 (Psychology - Applied Methods), students must pass PSY210 with a minimum grade of C. Lectures and lab tutorials are held in A-470. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0116",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY310: Advanced Seminar",
+    "answer": "To enroll in PSY310 (Psychology - Advanced Seminar), students must pass PSY250 with a minimum grade of B-. Lectures and lab tutorials are held in EW-357. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0117",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY340: Systems Design",
+    "answer": "To enroll in PSY340 (Psychology - Systems Design), students must pass PSY250 with a minimum grade of C+. Lectures and lab tutorials are held in SB-360. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0118",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY401: Senior Capstone I",
+    "answer": "To enroll in PSY401 (Psychology - Senior Capstone I), students must pass PSY310 with a minimum grade of C. Lectures and lab tutorials are held in A-421. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0119",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for PSY450: Research Thesis",
+    "answer": "To enroll in PSY450 (Psychology - Research Thesis), students must pass PSY401 with a minimum grade of B. Lectures and lab tutorials are held in EW-428. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0120",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS102: Foundations II",
+    "answer": "To enroll in BUS102 (Business Administration - Foundations II), students must pass BUS101 with a minimum grade of C-. Lectures and lab tutorials are held in BC-412. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0121",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS210: Intermediate Theory",
+    "answer": "To enroll in BUS210 (Business Administration - Intermediate Theory), students must pass BUS102 with a minimum grade of C. Lectures and lab tutorials are held in SB-179. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0122",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS250: Applied Methods",
+    "answer": "To enroll in BUS250 (Business Administration - Applied Methods), students must pass BUS210 with a minimum grade of C. Lectures and lab tutorials are held in EW-491. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0123",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS310: Advanced Seminar",
+    "answer": "To enroll in BUS310 (Business Administration - Advanced Seminar), students must pass BUS250 with a minimum grade of B-. Lectures and lab tutorials are held in SB-377. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0124",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS340: Systems Design",
+    "answer": "To enroll in BUS340 (Business Administration - Systems Design), students must pass BUS250 with a minimum grade of C+. Lectures and lab tutorials are held in BC-101. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0125",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS401: Senior Capstone I",
+    "answer": "To enroll in BUS401 (Business Administration - Senior Capstone I), students must pass BUS310 with a minimum grade of C. Lectures and lab tutorials are held in BC-266. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0126",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for BUS450: Research Thesis",
+    "answer": "To enroll in BUS450 (Business Administration - Research Thesis), students must pass BUS401 with a minimum grade of B. Lectures and lab tutorials are held in LA-110. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0127",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH102: Foundations II",
+    "answer": "To enroll in ARCH102 (Architecture - Foundations II), students must pass ARCH101 with a minimum grade of C-. Lectures and lab tutorials are held in A-286. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0128",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH210: Intermediate Theory",
+    "answer": "To enroll in ARCH210 (Architecture - Intermediate Theory), students must pass ARCH102 with a minimum grade of C. Lectures and lab tutorials are held in EW-223. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0129",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH250: Applied Methods",
+    "answer": "To enroll in ARCH250 (Architecture - Applied Methods), students must pass ARCH210 with a minimum grade of C. Lectures and lab tutorials are held in A-224. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0130",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH310: Advanced Seminar",
+    "answer": "To enroll in ARCH310 (Architecture - Advanced Seminar), students must pass ARCH250 with a minimum grade of B-. Lectures and lab tutorials are held in BC-141. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0131",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH340: Systems Design",
+    "answer": "To enroll in ARCH340 (Architecture - Systems Design), students must pass ARCH250 with a minimum grade of C+. Lectures and lab tutorials are held in A-475. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0132",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH401: Senior Capstone I",
+    "answer": "To enroll in ARCH401 (Architecture - Senior Capstone I), students must pass ARCH310 with a minimum grade of C. Lectures and lab tutorials are held in LA-136. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0133",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for ARCH450: Research Thesis",
+    "answer": "To enroll in ARCH450 (Architecture - Research Thesis), students must pass ARCH401 with a minimum grade of B. Lectures and lab tutorials are held in BC-493. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0134",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW102: Foundations II",
+    "answer": "To enroll in LAW102 (Legal Studies - Foundations II), students must pass LAW101 with a minimum grade of C-. Lectures and lab tutorials are held in SB-166. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0135",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW210: Intermediate Theory",
+    "answer": "To enroll in LAW210 (Legal Studies - Intermediate Theory), students must pass LAW102 with a minimum grade of C. Lectures and lab tutorials are held in LA-382. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0136",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW250: Applied Methods",
+    "answer": "To enroll in LAW250 (Legal Studies - Applied Methods), students must pass LAW210 with a minimum grade of C. Lectures and lab tutorials are held in SB-236. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0137",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW310: Advanced Seminar",
+    "answer": "To enroll in LAW310 (Legal Studies - Advanced Seminar), students must pass LAW250 with a minimum grade of B-. Lectures and lab tutorials are held in BC-411. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0138",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW340: Systems Design",
+    "answer": "To enroll in LAW340 (Legal Studies - Systems Design), students must pass LAW250 with a minimum grade of C+. Lectures and lab tutorials are held in LA-209. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0139",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW401: Senior Capstone I",
+    "answer": "To enroll in LAW401 (Legal Studies - Senior Capstone I), students must pass LAW310 with a minimum grade of C. Lectures and lab tutorials are held in BC-487. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0140",
+    "category": "Academic Regulations",
+    "title": "Prerequisites and Syllabus for LAW450: Research Thesis",
+    "answer": "To enroll in LAW450 (Legal Studies - Research Thesis), students must pass LAW401 with a minimum grade of B. Lectures and lab tutorials are held in SB-466. Attendance is mandatory for credit."
+  },
+  {
+    "id": "FAQ_0141",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Merit Honors Award",
+    "answer": "Recipients of the Merit Honors Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0142",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Merit Honors Courses",
+    "answer": "Courses completed at accredited external institutions in Merit Honors may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-102 to Admissions."
+  },
+  {
+    "id": "FAQ_0143",
+    "category": "Campus Life",
+    "title": "Merit Honors Student Club Registration and Room Booking",
+    "answer": "Recognized Merit Honors student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-103 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0144",
+    "category": "Career Services",
+    "title": "Merit Honors Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Merit Honors co-op placement may earn 3 pass/fail academic credits by registering for COOP-104 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0145",
+    "category": "IT Services",
+    "title": "Access and Quotas for Merit Honors Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Merit Honors workloads can request an account on Node-105 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0146",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Merit Honors Wing",
+    "answer": "Residents assigned to the Merit Honors Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-106 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0147",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Merit Honors",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Merit Honors in Wellness Annex WA-107, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0148",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Merit Honors",
+    "answer": "Rare manuscripts and archival datasets in Merit Honors are housed in Special Collections Reading Room SC-108 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0149",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for STEM Leadership Award",
+    "answer": "Recipients of the STEM Leadership Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0150",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for STEM Leadership Courses",
+    "answer": "Courses completed at accredited external institutions in STEM Leadership may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-110 to Admissions."
+  },
+  {
+    "id": "FAQ_0151",
+    "category": "Campus Life",
+    "title": "STEM Leadership Student Club Registration and Room Booking",
+    "answer": "Recognized STEM Leadership student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-111 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0152",
+    "category": "Career Services",
+    "title": "STEM Leadership Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time STEM Leadership co-op placement may earn 3 pass/fail academic credits by registering for COOP-112 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0153",
+    "category": "IT Services",
+    "title": "Access and Quotas for STEM Leadership Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for STEM Leadership workloads can request an account on Node-113 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0154",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for STEM Leadership Wing",
+    "answer": "Residents assigned to the STEM Leadership Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-114 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0155",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for STEM Leadership",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on STEM Leadership in Wellness Annex WA-115, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0156",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for STEM Leadership",
+    "answer": "Rare manuscripts and archival datasets in STEM Leadership are housed in Special Collections Reading Room SC-116 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0157",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Community Service Award",
+    "answer": "Recipients of the Community Service Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0158",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Community Service Courses",
+    "answer": "Courses completed at accredited external institutions in Community Service may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-118 to Admissions."
+  },
+  {
+    "id": "FAQ_0159",
+    "category": "Campus Life",
+    "title": "Community Service Student Club Registration and Room Booking",
+    "answer": "Recognized Community Service student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-119 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0160",
+    "category": "Career Services",
+    "title": "Community Service Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Community Service co-op placement may earn 3 pass/fail academic credits by registering for COOP-120 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0161",
+    "category": "IT Services",
+    "title": "Access and Quotas for Community Service Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Community Service workloads can request an account on Node-121 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0162",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Community Service Wing",
+    "answer": "Residents assigned to the Community Service Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-122 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0163",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Community Service",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Community Service in Wellness Annex WA-123, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0164",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Community Service",
+    "answer": "Rare manuscripts and archival datasets in Community Service are housed in Special Collections Reading Room SC-124 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0165",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for First-Generation Award",
+    "answer": "Recipients of the First-Generation Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0166",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for First-Generation Courses",
+    "answer": "Courses completed at accredited external institutions in First-Generation may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-126 to Admissions."
+  },
+  {
+    "id": "FAQ_0167",
+    "category": "Campus Life",
+    "title": "First-Generation Student Club Registration and Room Booking",
+    "answer": "Recognized First-Generation student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-127 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0168",
+    "category": "Career Services",
+    "title": "First-Generation Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time First-Generation co-op placement may earn 3 pass/fail academic credits by registering for COOP-128 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0169",
+    "category": "IT Services",
+    "title": "Access and Quotas for First-Generation Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for First-Generation workloads can request an account on Node-129 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0170",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for First-Generation Wing",
+    "answer": "Residents assigned to the First-Generation Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-130 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0171",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for First-Generation",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on First-Generation in Wellness Annex WA-131, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0172",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for First-Generation",
+    "answer": "Rare manuscripts and archival datasets in First-Generation are housed in Special Collections Reading Room SC-132 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0173",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Performing Arts Award",
+    "answer": "Recipients of the Performing Arts Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0174",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Performing Arts Courses",
+    "answer": "Courses completed at accredited external institutions in Performing Arts may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-134 to Admissions."
+  },
+  {
+    "id": "FAQ_0175",
+    "category": "Campus Life",
+    "title": "Performing Arts Student Club Registration and Room Booking",
+    "answer": "Recognized Performing Arts student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-135 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0176",
+    "category": "Career Services",
+    "title": "Performing Arts Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Performing Arts co-op placement may earn 3 pass/fail academic credits by registering for COOP-136 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0177",
+    "category": "IT Services",
+    "title": "Access and Quotas for Performing Arts Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Performing Arts workloads can request an account on Node-137 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0178",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Performing Arts Wing",
+    "answer": "Residents assigned to the Performing Arts Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-138 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0179",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Performing Arts",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Performing Arts in Wellness Annex WA-139, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0180",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Performing Arts",
+    "answer": "Rare manuscripts and archival datasets in Performing Arts are housed in Special Collections Reading Room SC-140 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0181",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Sustainability Award",
+    "answer": "Recipients of the Sustainability Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0182",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Sustainability Courses",
+    "answer": "Courses completed at accredited external institutions in Sustainability may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-142 to Admissions."
+  },
+  {
+    "id": "FAQ_0183",
+    "category": "Campus Life",
+    "title": "Sustainability Student Club Registration and Room Booking",
+    "answer": "Recognized Sustainability student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-143 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0184",
+    "category": "Career Services",
+    "title": "Sustainability Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Sustainability co-op placement may earn 3 pass/fail academic credits by registering for COOP-144 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0185",
+    "category": "IT Services",
+    "title": "Access and Quotas for Sustainability Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Sustainability workloads can request an account on Node-145 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0186",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Sustainability Wing",
+    "answer": "Residents assigned to the Sustainability Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-146 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0187",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Sustainability",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Sustainability in Wellness Annex WA-147, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0188",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Sustainability",
+    "answer": "Rare manuscripts and archival datasets in Sustainability are housed in Special Collections Reading Room SC-148 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0189",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Data Analytics Award",
+    "answer": "Recipients of the Data Analytics Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0190",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Data Analytics Courses",
+    "answer": "Courses completed at accredited external institutions in Data Analytics may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-150 to Admissions."
+  },
+  {
+    "id": "FAQ_0191",
+    "category": "Campus Life",
+    "title": "Data Analytics Student Club Registration and Room Booking",
+    "answer": "Recognized Data Analytics student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-151 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0192",
+    "category": "Career Services",
+    "title": "Data Analytics Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Data Analytics co-op placement may earn 3 pass/fail academic credits by registering for COOP-152 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0193",
+    "category": "IT Services",
+    "title": "Access and Quotas for Data Analytics Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Data Analytics workloads can request an account on Node-153 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0194",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Data Analytics Wing",
+    "answer": "Residents assigned to the Data Analytics Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-154 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0195",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Data Analytics",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Data Analytics in Wellness Annex WA-155, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0196",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Data Analytics",
+    "answer": "Rare manuscripts and archival datasets in Data Analytics are housed in Special Collections Reading Room SC-156 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0197",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Cybersecurity Award",
+    "answer": "Recipients of the Cybersecurity Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0198",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Cybersecurity Courses",
+    "answer": "Courses completed at accredited external institutions in Cybersecurity may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-158 to Admissions."
+  },
+  {
+    "id": "FAQ_0199",
+    "category": "Campus Life",
+    "title": "Cybersecurity Student Club Registration and Room Booking",
+    "answer": "Recognized Cybersecurity student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-159 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0200",
+    "category": "Career Services",
+    "title": "Cybersecurity Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Cybersecurity co-op placement may earn 3 pass/fail academic credits by registering for COOP-160 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0201",
+    "category": "IT Services",
+    "title": "Access and Quotas for Cybersecurity Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Cybersecurity workloads can request an account on Node-161 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0202",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Cybersecurity Wing",
+    "answer": "Residents assigned to the Cybersecurity Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-162 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0203",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Cybersecurity",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Cybersecurity in Wellness Annex WA-163, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0204",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Cybersecurity",
+    "answer": "Rare manuscripts and archival datasets in Cybersecurity are housed in Special Collections Reading Room SC-164 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0205",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Biomedical Award",
+    "answer": "Recipients of the Biomedical Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0206",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Biomedical Courses",
+    "answer": "Courses completed at accredited external institutions in Biomedical may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-166 to Admissions."
+  },
+  {
+    "id": "FAQ_0207",
+    "category": "Campus Life",
+    "title": "Biomedical Student Club Registration and Room Booking",
+    "answer": "Recognized Biomedical student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-167 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0208",
+    "category": "Career Services",
+    "title": "Biomedical Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Biomedical co-op placement may earn 3 pass/fail academic credits by registering for COOP-168 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0209",
+    "category": "IT Services",
+    "title": "Access and Quotas for Biomedical Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Biomedical workloads can request an account on Node-169 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0210",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Biomedical Wing",
+    "answer": "Residents assigned to the Biomedical Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-170 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0211",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Biomedical",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Biomedical in Wellness Annex WA-171, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0212",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Biomedical",
+    "answer": "Rare manuscripts and archival datasets in Biomedical are housed in Special Collections Reading Room SC-172 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0213",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Robotics Award",
+    "answer": "Recipients of the Robotics Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0214",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Robotics Courses",
+    "answer": "Courses completed at accredited external institutions in Robotics may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-174 to Admissions."
+  },
+  {
+    "id": "FAQ_0215",
+    "category": "Campus Life",
+    "title": "Robotics Student Club Registration and Room Booking",
+    "answer": "Recognized Robotics student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-175 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0216",
+    "category": "Career Services",
+    "title": "Robotics Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Robotics co-op placement may earn 3 pass/fail academic credits by registering for COOP-176 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0217",
+    "category": "IT Services",
+    "title": "Access and Quotas for Robotics Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Robotics workloads can request an account on Node-177 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0218",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Robotics Wing",
+    "answer": "Residents assigned to the Robotics Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-178 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0219",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Robotics",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Robotics in Wellness Annex WA-179, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0220",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Robotics",
+    "answer": "Rare manuscripts and archival datasets in Robotics are housed in Special Collections Reading Room SC-180 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0221",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Global Studies Award",
+    "answer": "Recipients of the Global Studies Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0222",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Global Studies Courses",
+    "answer": "Courses completed at accredited external institutions in Global Studies may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-182 to Admissions."
+  },
+  {
+    "id": "FAQ_0223",
+    "category": "Campus Life",
+    "title": "Global Studies Student Club Registration and Room Booking",
+    "answer": "Recognized Global Studies student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-183 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0224",
+    "category": "Career Services",
+    "title": "Global Studies Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Global Studies co-op placement may earn 3 pass/fail academic credits by registering for COOP-184 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0225",
+    "category": "IT Services",
+    "title": "Access and Quotas for Global Studies Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Global Studies workloads can request an account on Node-185 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0226",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Global Studies Wing",
+    "answer": "Residents assigned to the Global Studies Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-186 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0227",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Global Studies",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Global Studies in Wellness Annex WA-187, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0228",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Global Studies",
+    "answer": "Rare manuscripts and archival datasets in Global Studies are housed in Special Collections Reading Room SC-188 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0229",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Entrepreneurship Award",
+    "answer": "Recipients of the Entrepreneurship Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0230",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Entrepreneurship Courses",
+    "answer": "Courses completed at accredited external institutions in Entrepreneurship may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-190 to Admissions."
+  },
+  {
+    "id": "FAQ_0231",
+    "category": "Campus Life",
+    "title": "Entrepreneurship Student Club Registration and Room Booking",
+    "answer": "Recognized Entrepreneurship student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-191 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0232",
+    "category": "Career Services",
+    "title": "Entrepreneurship Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Entrepreneurship co-op placement may earn 3 pass/fail academic credits by registering for COOP-192 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0233",
+    "category": "IT Services",
+    "title": "Access and Quotas for Entrepreneurship Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Entrepreneurship workloads can request an account on Node-193 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0234",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Entrepreneurship Wing",
+    "answer": "Residents assigned to the Entrepreneurship Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-194 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0235",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Entrepreneurship",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Entrepreneurship in Wellness Annex WA-195, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0236",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Entrepreneurship",
+    "answer": "Rare manuscripts and archival datasets in Entrepreneurship are housed in Special Collections Reading Room SC-196 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0237",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Journalism Award",
+    "answer": "Recipients of the Journalism Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0238",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Journalism Courses",
+    "answer": "Courses completed at accredited external institutions in Journalism may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-198 to Admissions."
+  },
+  {
+    "id": "FAQ_0239",
+    "category": "Campus Life",
+    "title": "Journalism Student Club Registration and Room Booking",
+    "answer": "Recognized Journalism student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-199 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0240",
+    "category": "Career Services",
+    "title": "Journalism Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Journalism co-op placement may earn 3 pass/fail academic credits by registering for COOP-200 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0241",
+    "category": "IT Services",
+    "title": "Access and Quotas for Journalism Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Journalism workloads can request an account on Node-201 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0242",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Journalism Wing",
+    "answer": "Residents assigned to the Journalism Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-202 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0243",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Journalism",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Journalism in Wellness Annex WA-203, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0244",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Journalism",
+    "answer": "Rare manuscripts and archival datasets in Journalism are housed in Special Collections Reading Room SC-204 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0245",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Public Policy Award",
+    "answer": "Recipients of the Public Policy Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0246",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Public Policy Courses",
+    "answer": "Courses completed at accredited external institutions in Public Policy may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-206 to Admissions."
+  },
+  {
+    "id": "FAQ_0247",
+    "category": "Campus Life",
+    "title": "Public Policy Student Club Registration and Room Booking",
+    "answer": "Recognized Public Policy student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-207 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0248",
+    "category": "Career Services",
+    "title": "Public Policy Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Public Policy co-op placement may earn 3 pass/fail academic credits by registering for COOP-208 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0249",
+    "category": "IT Services",
+    "title": "Access and Quotas for Public Policy Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Public Policy workloads can request an account on Node-209 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0250",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Public Policy Wing",
+    "answer": "Residents assigned to the Public Policy Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-210 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0251",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Public Policy",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Public Policy in Wellness Annex WA-211, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0252",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Public Policy",
+    "answer": "Rare manuscripts and archival datasets in Public Policy are housed in Special Collections Reading Room SC-212 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0253",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Environmental Award",
+    "answer": "Recipients of the Environmental Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0254",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Environmental Courses",
+    "answer": "Courses completed at accredited external institutions in Environmental may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-214 to Admissions."
+  },
+  {
+    "id": "FAQ_0255",
+    "category": "Campus Life",
+    "title": "Environmental Student Club Registration and Room Booking",
+    "answer": "Recognized Environmental student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-215 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0256",
+    "category": "Career Services",
+    "title": "Environmental Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Environmental co-op placement may earn 3 pass/fail academic credits by registering for COOP-216 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0257",
+    "category": "IT Services",
+    "title": "Access and Quotas for Environmental Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Environmental workloads can request an account on Node-217 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0258",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Environmental Wing",
+    "answer": "Residents assigned to the Environmental Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-218 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0259",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Environmental",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Environmental in Wellness Annex WA-219, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0260",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Environmental",
+    "answer": "Rare manuscripts and archival datasets in Environmental are housed in Special Collections Reading Room SC-220 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0261",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Quantum Computing Award",
+    "answer": "Recipients of the Quantum Computing Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0262",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Quantum Computing Courses",
+    "answer": "Courses completed at accredited external institutions in Quantum Computing may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-222 to Admissions."
+  },
+  {
+    "id": "FAQ_0263",
+    "category": "Campus Life",
+    "title": "Quantum Computing Student Club Registration and Room Booking",
+    "answer": "Recognized Quantum Computing student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-223 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0264",
+    "category": "Career Services",
+    "title": "Quantum Computing Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Quantum Computing co-op placement may earn 3 pass/fail academic credits by registering for COOP-224 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0265",
+    "category": "IT Services",
+    "title": "Access and Quotas for Quantum Computing Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Quantum Computing workloads can request an account on Node-225 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0266",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Quantum Computing Wing",
+    "answer": "Residents assigned to the Quantum Computing Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-226 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0267",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Quantum Computing",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Quantum Computing in Wellness Annex WA-227, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0268",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Quantum Computing",
+    "answer": "Rare manuscripts and archival datasets in Quantum Computing are housed in Special Collections Reading Room SC-228 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0269",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Machine Learning Award",
+    "answer": "Recipients of the Machine Learning Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0270",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Machine Learning Courses",
+    "answer": "Courses completed at accredited external institutions in Machine Learning may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-230 to Admissions."
+  },
+  {
+    "id": "FAQ_0271",
+    "category": "Campus Life",
+    "title": "Machine Learning Student Club Registration and Room Booking",
+    "answer": "Recognized Machine Learning student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-231 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0272",
+    "category": "Career Services",
+    "title": "Machine Learning Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Machine Learning co-op placement may earn 3 pass/fail academic credits by registering for COOP-232 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0273",
+    "category": "IT Services",
+    "title": "Access and Quotas for Machine Learning Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Machine Learning workloads can request an account on Node-233 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0274",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Machine Learning Wing",
+    "answer": "Residents assigned to the Machine Learning Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-234 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0275",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Machine Learning",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Machine Learning in Wellness Annex WA-235, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0276",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Machine Learning",
+    "answer": "Rare manuscripts and archival datasets in Machine Learning are housed in Special Collections Reading Room SC-236 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0277",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Civil Engineering Award",
+    "answer": "Recipients of the Civil Engineering Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0278",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Civil Engineering Courses",
+    "answer": "Courses completed at accredited external institutions in Civil Engineering may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-238 to Admissions."
+  },
+  {
+    "id": "FAQ_0279",
+    "category": "Campus Life",
+    "title": "Civil Engineering Student Club Registration and Room Booking",
+    "answer": "Recognized Civil Engineering student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-239 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0280",
+    "category": "Career Services",
+    "title": "Civil Engineering Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Civil Engineering co-op placement may earn 3 pass/fail academic credits by registering for COOP-240 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0281",
+    "category": "IT Services",
+    "title": "Access and Quotas for Civil Engineering Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Civil Engineering workloads can request an account on Node-241 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0282",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Civil Engineering Wing",
+    "answer": "Residents assigned to the Civil Engineering Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-242 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0283",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Civil Engineering",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Civil Engineering in Wellness Annex WA-243, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0284",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Civil Engineering",
+    "answer": "Rare manuscripts and archival datasets in Civil Engineering are housed in Special Collections Reading Room SC-244 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0285",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Aerospace Award",
+    "answer": "Recipients of the Aerospace Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0286",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Aerospace Courses",
+    "answer": "Courses completed at accredited external institutions in Aerospace may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-246 to Admissions."
+  },
+  {
+    "id": "FAQ_0287",
+    "category": "Campus Life",
+    "title": "Aerospace Student Club Registration and Room Booking",
+    "answer": "Recognized Aerospace student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-247 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0288",
+    "category": "Career Services",
+    "title": "Aerospace Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Aerospace co-op placement may earn 3 pass/fail academic credits by registering for COOP-248 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0289",
+    "category": "IT Services",
+    "title": "Access and Quotas for Aerospace Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Aerospace workloads can request an account on Node-249 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0290",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Aerospace Wing",
+    "answer": "Residents assigned to the Aerospace Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-250 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0291",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Aerospace",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Aerospace in Wellness Annex WA-251, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0292",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Aerospace",
+    "answer": "Rare manuscripts and archival datasets in Aerospace are housed in Special Collections Reading Room SC-252 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0293",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Digital Humanities Award",
+    "answer": "Recipients of the Digital Humanities Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0294",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Digital Humanities Courses",
+    "answer": "Courses completed at accredited external institutions in Digital Humanities may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-254 to Admissions."
+  },
+  {
+    "id": "FAQ_0295",
+    "category": "Campus Life",
+    "title": "Digital Humanities Student Club Registration and Room Booking",
+    "answer": "Recognized Digital Humanities student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-255 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0296",
+    "category": "Career Services",
+    "title": "Digital Humanities Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Digital Humanities co-op placement may earn 3 pass/fail academic credits by registering for COOP-256 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0297",
+    "category": "IT Services",
+    "title": "Access and Quotas for Digital Humanities Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Digital Humanities workloads can request an account on Node-257 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0298",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Digital Humanities Wing",
+    "answer": "Residents assigned to the Digital Humanities Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-258 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0299",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Digital Humanities",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Digital Humanities in Wellness Annex WA-259, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0300",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Digital Humanities",
+    "answer": "Rare manuscripts and archival datasets in Digital Humanities are housed in Special Collections Reading Room SC-260 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0301",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Supply Chain Award",
+    "answer": "Recipients of the Supply Chain Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0302",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Supply Chain Courses",
+    "answer": "Courses completed at accredited external institutions in Supply Chain may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-262 to Admissions."
+  },
+  {
+    "id": "FAQ_0303",
+    "category": "Campus Life",
+    "title": "Supply Chain Student Club Registration and Room Booking",
+    "answer": "Recognized Supply Chain student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-263 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0304",
+    "category": "Career Services",
+    "title": "Supply Chain Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Supply Chain co-op placement may earn 3 pass/fail academic credits by registering for COOP-264 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0305",
+    "category": "IT Services",
+    "title": "Access and Quotas for Supply Chain Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Supply Chain workloads can request an account on Node-265 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0306",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Supply Chain Wing",
+    "answer": "Residents assigned to the Supply Chain Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-266 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0307",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Supply Chain",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Supply Chain in Wellness Annex WA-267, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0308",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Supply Chain",
+    "answer": "Rare manuscripts and archival datasets in Supply Chain are housed in Special Collections Reading Room SC-268 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0309",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Bioinformatics Award",
+    "answer": "Recipients of the Bioinformatics Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0310",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Bioinformatics Courses",
+    "answer": "Courses completed at accredited external institutions in Bioinformatics may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-270 to Admissions."
+  },
+  {
+    "id": "FAQ_0311",
+    "category": "Campus Life",
+    "title": "Bioinformatics Student Club Registration and Room Booking",
+    "answer": "Recognized Bioinformatics student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-271 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0312",
+    "category": "Career Services",
+    "title": "Bioinformatics Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Bioinformatics co-op placement may earn 3 pass/fail academic credits by registering for COOP-272 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0313",
+    "category": "IT Services",
+    "title": "Access and Quotas for Bioinformatics Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Bioinformatics workloads can request an account on Node-273 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0314",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Bioinformatics Wing",
+    "answer": "Residents assigned to the Bioinformatics Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-274 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0315",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Bioinformatics",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Bioinformatics in Wellness Annex WA-275, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0316",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Bioinformatics",
+    "answer": "Rare manuscripts and archival datasets in Bioinformatics are housed in Special Collections Reading Room SC-276 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0317",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Urban Planning Award",
+    "answer": "Recipients of the Urban Planning Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0318",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Urban Planning Courses",
+    "answer": "Courses completed at accredited external institutions in Urban Planning may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-278 to Admissions."
+  },
+  {
+    "id": "FAQ_0319",
+    "category": "Campus Life",
+    "title": "Urban Planning Student Club Registration and Room Booking",
+    "answer": "Recognized Urban Planning student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-279 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0320",
+    "category": "Career Services",
+    "title": "Urban Planning Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Urban Planning co-op placement may earn 3 pass/fail academic credits by registering for COOP-280 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0321",
+    "category": "IT Services",
+    "title": "Access and Quotas for Urban Planning Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Urban Planning workloads can request an account on Node-281 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0322",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Urban Planning Wing",
+    "answer": "Residents assigned to the Urban Planning Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-282 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0323",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Urban Planning",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Urban Planning in Wellness Annex WA-283, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0324",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Urban Planning",
+    "answer": "Rare manuscripts and archival datasets in Urban Planning are housed in Special Collections Reading Room SC-284 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0325",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Renewable Energy Award",
+    "answer": "Recipients of the Renewable Energy Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0326",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Renewable Energy Courses",
+    "answer": "Courses completed at accredited external institutions in Renewable Energy may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-286 to Admissions."
+  },
+  {
+    "id": "FAQ_0327",
+    "category": "Campus Life",
+    "title": "Renewable Energy Student Club Registration and Room Booking",
+    "answer": "Recognized Renewable Energy student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-287 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0328",
+    "category": "Career Services",
+    "title": "Renewable Energy Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Renewable Energy co-op placement may earn 3 pass/fail academic credits by registering for COOP-288 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0329",
+    "category": "IT Services",
+    "title": "Access and Quotas for Renewable Energy Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Renewable Energy workloads can request an account on Node-289 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0330",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Renewable Energy Wing",
+    "answer": "Residents assigned to the Renewable Energy Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-290 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0331",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Renewable Energy",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Renewable Energy in Wellness Annex WA-291, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0332",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Renewable Energy",
+    "answer": "Rare manuscripts and archival datasets in Renewable Energy are housed in Special Collections Reading Room SC-292 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0333",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Microbiology Award",
+    "answer": "Recipients of the Microbiology Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0334",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Microbiology Courses",
+    "answer": "Courses completed at accredited external institutions in Microbiology may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-294 to Admissions."
+  },
+  {
+    "id": "FAQ_0335",
+    "category": "Campus Life",
+    "title": "Microbiology Student Club Registration and Room Booking",
+    "answer": "Recognized Microbiology student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-295 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0336",
+    "category": "Career Services",
+    "title": "Microbiology Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Microbiology co-op placement may earn 3 pass/fail academic credits by registering for COOP-296 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0337",
+    "category": "IT Services",
+    "title": "Access and Quotas for Microbiology Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Microbiology workloads can request an account on Node-297 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0338",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Microbiology Wing",
+    "answer": "Residents assigned to the Microbiology Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-298 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0339",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Microbiology",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Microbiology in Wellness Annex WA-299, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0340",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Microbiology",
+    "answer": "Rare manuscripts and archival datasets in Microbiology are housed in Special Collections Reading Room SC-300 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0341",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Astrophysics Award",
+    "answer": "Recipients of the Astrophysics Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0342",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Astrophysics Courses",
+    "answer": "Courses completed at accredited external institutions in Astrophysics may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-302 to Admissions."
+  },
+  {
+    "id": "FAQ_0343",
+    "category": "Campus Life",
+    "title": "Astrophysics Student Club Registration and Room Booking",
+    "answer": "Recognized Astrophysics student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-303 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0344",
+    "category": "Career Services",
+    "title": "Astrophysics Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Astrophysics co-op placement may earn 3 pass/fail academic credits by registering for COOP-304 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0345",
+    "category": "IT Services",
+    "title": "Access and Quotas for Astrophysics Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Astrophysics workloads can request an account on Node-305 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0346",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Astrophysics Wing",
+    "answer": "Residents assigned to the Astrophysics Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-306 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0347",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Astrophysics",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Astrophysics in Wellness Annex WA-307, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0348",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Astrophysics",
+    "answer": "Rare manuscripts and archival datasets in Astrophysics are housed in Special Collections Reading Room SC-308 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0349",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Linguistics Award",
+    "answer": "Recipients of the Linguistics Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0350",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Linguistics Courses",
+    "answer": "Courses completed at accredited external institutions in Linguistics may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-310 to Admissions."
+  },
+  {
+    "id": "FAQ_0351",
+    "category": "Campus Life",
+    "title": "Linguistics Student Club Registration and Room Booking",
+    "answer": "Recognized Linguistics student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-311 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0352",
+    "category": "Career Services",
+    "title": "Linguistics Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Linguistics co-op placement may earn 3 pass/fail academic credits by registering for COOP-312 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0353",
+    "category": "IT Services",
+    "title": "Access and Quotas for Linguistics Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Linguistics workloads can request an account on Node-313 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0354",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Linguistics Wing",
+    "answer": "Residents assigned to the Linguistics Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-314 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0355",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Linguistics",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Linguistics in Wellness Annex WA-315, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0356",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Linguistics",
+    "answer": "Rare manuscripts and archival datasets in Linguistics are housed in Special Collections Reading Room SC-316 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0357",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Cognitive Science Award",
+    "answer": "Recipients of the Cognitive Science Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0358",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Cognitive Science Courses",
+    "answer": "Courses completed at accredited external institutions in Cognitive Science may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-318 to Admissions."
+  },
+  {
+    "id": "FAQ_0359",
+    "category": "Campus Life",
+    "title": "Cognitive Science Student Club Registration and Room Booking",
+    "answer": "Recognized Cognitive Science student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-319 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0360",
+    "category": "Career Services",
+    "title": "Cognitive Science Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Cognitive Science co-op placement may earn 3 pass/fail academic credits by registering for COOP-320 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0361",
+    "category": "IT Services",
+    "title": "Access and Quotas for Cognitive Science Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Cognitive Science workloads can request an account on Node-321 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0362",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Cognitive Science Wing",
+    "answer": "Residents assigned to the Cognitive Science Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-322 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0363",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Cognitive Science",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Cognitive Science in Wellness Annex WA-323, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0364",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Cognitive Science",
+    "answer": "Rare manuscripts and archival datasets in Cognitive Science are housed in Special Collections Reading Room SC-324 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0365",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Financial Engineering Award",
+    "answer": "Recipients of the Financial Engineering Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0366",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Financial Engineering Courses",
+    "answer": "Courses completed at accredited external institutions in Financial Engineering may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-326 to Admissions."
+  },
+  {
+    "id": "FAQ_0367",
+    "category": "Campus Life",
+    "title": "Financial Engineering Student Club Registration and Room Booking",
+    "answer": "Recognized Financial Engineering student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-327 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0368",
+    "category": "Career Services",
+    "title": "Financial Engineering Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Financial Engineering co-op placement may earn 3 pass/fail academic credits by registering for COOP-328 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0369",
+    "category": "IT Services",
+    "title": "Access and Quotas for Financial Engineering Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Financial Engineering workloads can request an account on Node-329 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0370",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Financial Engineering Wing",
+    "answer": "Residents assigned to the Financial Engineering Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-330 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0371",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Financial Engineering",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Financial Engineering in Wellness Annex WA-331, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0372",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Financial Engineering",
+    "answer": "Rare manuscripts and archival datasets in Financial Engineering are housed in Special Collections Reading Room SC-332 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0373",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Sociology Award",
+    "answer": "Recipients of the Sociology Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0374",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Sociology Courses",
+    "answer": "Courses completed at accredited external institutions in Sociology may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-334 to Admissions."
+  },
+  {
+    "id": "FAQ_0375",
+    "category": "Campus Life",
+    "title": "Sociology Student Club Registration and Room Booking",
+    "answer": "Recognized Sociology student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-335 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0376",
+    "category": "Career Services",
+    "title": "Sociology Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Sociology co-op placement may earn 3 pass/fail academic credits by registering for COOP-336 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0377",
+    "category": "IT Services",
+    "title": "Access and Quotas for Sociology Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Sociology workloads can request an account on Node-337 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0378",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Sociology Wing",
+    "answer": "Residents assigned to the Sociology Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-338 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0379",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Sociology",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Sociology in Wellness Annex WA-339, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0380",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Sociology",
+    "answer": "Rare manuscripts and archival datasets in Sociology are housed in Special Collections Reading Room SC-340 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0381",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for International Trade Award",
+    "answer": "Recipients of the International Trade Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0382",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for International Trade Courses",
+    "answer": "Courses completed at accredited external institutions in International Trade may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-342 to Admissions."
+  },
+  {
+    "id": "FAQ_0383",
+    "category": "Campus Life",
+    "title": "International Trade Student Club Registration and Room Booking",
+    "answer": "Recognized International Trade student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-343 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0384",
+    "category": "Career Services",
+    "title": "International Trade Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time International Trade co-op placement may earn 3 pass/fail academic credits by registering for COOP-344 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0385",
+    "category": "IT Services",
+    "title": "Access and Quotas for International Trade Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for International Trade workloads can request an account on Node-345 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0386",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for International Trade Wing",
+    "answer": "Residents assigned to the International Trade Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-346 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0387",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for International Trade",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on International Trade in Wellness Annex WA-347, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0388",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for International Trade",
+    "answer": "Rare manuscripts and archival datasets in International Trade are housed in Special Collections Reading Room SC-348 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0389",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Marine Biology Award",
+    "answer": "Recipients of the Marine Biology Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0390",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Marine Biology Courses",
+    "answer": "Courses completed at accredited external institutions in Marine Biology may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-350 to Admissions."
+  },
+  {
+    "id": "FAQ_0391",
+    "category": "Campus Life",
+    "title": "Marine Biology Student Club Registration and Room Booking",
+    "answer": "Recognized Marine Biology student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-351 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0392",
+    "category": "Career Services",
+    "title": "Marine Biology Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Marine Biology co-op placement may earn 3 pass/fail academic credits by registering for COOP-352 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0393",
+    "category": "IT Services",
+    "title": "Access and Quotas for Marine Biology Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Marine Biology workloads can request an account on Node-353 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0394",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Marine Biology Wing",
+    "answer": "Residents assigned to the Marine Biology Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-354 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0395",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Marine Biology",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Marine Biology in Wellness Annex WA-355, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0396",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Marine Biology",
+    "answer": "Rare manuscripts and archival datasets in Marine Biology are housed in Special Collections Reading Room SC-356 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0397",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Materials Science Award",
+    "answer": "Recipients of the Materials Science Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0398",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Materials Science Courses",
+    "answer": "Courses completed at accredited external institutions in Materials Science may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-358 to Admissions."
+  },
+  {
+    "id": "FAQ_0399",
+    "category": "Campus Life",
+    "title": "Materials Science Student Club Registration and Room Booking",
+    "answer": "Recognized Materials Science student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-359 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0400",
+    "category": "Career Services",
+    "title": "Materials Science Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Materials Science co-op placement may earn 3 pass/fail academic credits by registering for COOP-360 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0401",
+    "category": "IT Services",
+    "title": "Access and Quotas for Materials Science Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Materials Science workloads can request an account on Node-361 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0402",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Materials Science Wing",
+    "answer": "Residents assigned to the Materials Science Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-362 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0403",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Materials Science",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Materials Science in Wellness Annex WA-363, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0404",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Materials Science",
+    "answer": "Rare manuscripts and archival datasets in Materials Science are housed in Special Collections Reading Room SC-364 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0405",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Ethics and Law Award",
+    "answer": "Recipients of the Ethics and Law Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0406",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Ethics and Law Courses",
+    "answer": "Courses completed at accredited external institutions in Ethics and Law may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-366 to Admissions."
+  },
+  {
+    "id": "FAQ_0407",
+    "category": "Campus Life",
+    "title": "Ethics and Law Student Club Registration and Room Booking",
+    "answer": "Recognized Ethics and Law student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-367 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0408",
+    "category": "Career Services",
+    "title": "Ethics and Law Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Ethics and Law co-op placement may earn 3 pass/fail academic credits by registering for COOP-368 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0409",
+    "category": "IT Services",
+    "title": "Access and Quotas for Ethics and Law Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Ethics and Law workloads can request an account on Node-369 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0410",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Ethics and Law Wing",
+    "answer": "Residents assigned to the Ethics and Law Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-370 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0411",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Ethics and Law",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Ethics and Law in Wellness Annex WA-371, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0412",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Ethics and Law",
+    "answer": "Rare manuscripts and archival datasets in Ethics and Law are housed in Special Collections Reading Room SC-372 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0413",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Graphic Design Award",
+    "answer": "Recipients of the Graphic Design Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0414",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Graphic Design Courses",
+    "answer": "Courses completed at accredited external institutions in Graphic Design may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-374 to Admissions."
+  },
+  {
+    "id": "FAQ_0415",
+    "category": "Campus Life",
+    "title": "Graphic Design Student Club Registration and Room Booking",
+    "answer": "Recognized Graphic Design student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-375 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0416",
+    "category": "Career Services",
+    "title": "Graphic Design Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Graphic Design co-op placement may earn 3 pass/fail academic credits by registering for COOP-376 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0417",
+    "category": "IT Services",
+    "title": "Access and Quotas for Graphic Design Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Graphic Design workloads can request an account on Node-377 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0418",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Graphic Design Wing",
+    "answer": "Residents assigned to the Graphic Design Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-378 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0419",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Graphic Design",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Graphic Design in Wellness Annex WA-379, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0420",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Graphic Design",
+    "answer": "Rare manuscripts and archival datasets in Graphic Design are housed in Special Collections Reading Room SC-380 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0421",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Music Production Award",
+    "answer": "Recipients of the Music Production Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0422",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Music Production Courses",
+    "answer": "Courses completed at accredited external institutions in Music Production may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-382 to Admissions."
+  },
+  {
+    "id": "FAQ_0423",
+    "category": "Campus Life",
+    "title": "Music Production Student Club Registration and Room Booking",
+    "answer": "Recognized Music Production student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-383 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0424",
+    "category": "Career Services",
+    "title": "Music Production Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Music Production co-op placement may earn 3 pass/fail academic credits by registering for COOP-384 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0425",
+    "category": "IT Services",
+    "title": "Access and Quotas for Music Production Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Music Production workloads can request an account on Node-385 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0426",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Music Production Wing",
+    "answer": "Residents assigned to the Music Production Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-386 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0427",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Music Production",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Music Production in Wellness Annex WA-387, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0428",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Music Production",
+    "answer": "Rare manuscripts and archival datasets in Music Production are housed in Special Collections Reading Room SC-388 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0429",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Film Studies Award",
+    "answer": "Recipients of the Film Studies Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0430",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Film Studies Courses",
+    "answer": "Courses completed at accredited external institutions in Film Studies may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-390 to Admissions."
+  },
+  {
+    "id": "FAQ_0431",
+    "category": "Campus Life",
+    "title": "Film Studies Student Club Registration and Room Booking",
+    "answer": "Recognized Film Studies student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-391 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0432",
+    "category": "Career Services",
+    "title": "Film Studies Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Film Studies co-op placement may earn 3 pass/fail academic credits by registering for COOP-392 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0433",
+    "category": "IT Services",
+    "title": "Access and Quotas for Film Studies Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Film Studies workloads can request an account on Node-393 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0434",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Film Studies Wing",
+    "answer": "Residents assigned to the Film Studies Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-394 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0435",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Film Studies",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Film Studies in Wellness Annex WA-395, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0436",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Film Studies",
+    "answer": "Rare manuscripts and archival datasets in Film Studies are housed in Special Collections Reading Room SC-396 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0437",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Sports Management Award",
+    "answer": "Recipients of the Sports Management Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0438",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Sports Management Courses",
+    "answer": "Courses completed at accredited external institutions in Sports Management may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-398 to Admissions."
+  },
+  {
+    "id": "FAQ_0439",
+    "category": "Campus Life",
+    "title": "Sports Management Student Club Registration and Room Booking",
+    "answer": "Recognized Sports Management student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-399 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0440",
+    "category": "Career Services",
+    "title": "Sports Management Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Sports Management co-op placement may earn 3 pass/fail academic credits by registering for COOP-400 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0441",
+    "category": "IT Services",
+    "title": "Access and Quotas for Sports Management Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Sports Management workloads can request an account on Node-401 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0442",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Sports Management Wing",
+    "answer": "Residents assigned to the Sports Management Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-402 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0443",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Sports Management",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Sports Management in Wellness Annex WA-403, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0444",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Sports Management",
+    "answer": "Rare manuscripts and archival datasets in Sports Management are housed in Special Collections Reading Room SC-404 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0445",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Nutrition Award",
+    "answer": "Recipients of the Nutrition Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.25 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0446",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Nutrition Courses",
+    "answer": "Courses completed at accredited external institutions in Nutrition may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-406 to Admissions."
+  },
+  {
+    "id": "FAQ_0447",
+    "category": "Campus Life",
+    "title": "Nutrition Student Club Registration and Room Booking",
+    "answer": "Recognized Nutrition student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-407 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0448",
+    "category": "Career Services",
+    "title": "Nutrition Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Nutrition co-op placement may earn 3 pass/fail academic credits by registering for COOP-408 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0449",
+    "category": "IT Services",
+    "title": "Access and Quotas for Nutrition Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Nutrition workloads can request an account on Node-409 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0450",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Nutrition Wing",
+    "answer": "Residents assigned to the Nutrition Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-410 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0451",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Nutrition",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Nutrition in Wellness Annex WA-411, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0452",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Nutrition",
+    "answer": "Rare manuscripts and archival datasets in Nutrition are housed in Special Collections Reading Room SC-412 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0453",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Kinesiology Award",
+    "answer": "Recipients of the Kinesiology Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0454",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Kinesiology Courses",
+    "answer": "Courses completed at accredited external institutions in Kinesiology may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-414 to Admissions."
+  },
+  {
+    "id": "FAQ_0455",
+    "category": "Campus Life",
+    "title": "Kinesiology Student Club Registration and Room Booking",
+    "answer": "Recognized Kinesiology student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-415 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0456",
+    "category": "Career Services",
+    "title": "Kinesiology Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Kinesiology co-op placement may earn 3 pass/fail academic credits by registering for COOP-416 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0457",
+    "category": "IT Services",
+    "title": "Access and Quotas for Kinesiology Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Kinesiology workloads can request an account on Node-417 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0458",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Kinesiology Wing",
+    "answer": "Residents assigned to the Kinesiology Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-418 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0459",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Kinesiology",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Kinesiology in Wellness Annex WA-419, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0460",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Kinesiology",
+    "answer": "Rare manuscripts and archival datasets in Kinesiology are housed in Special Collections Reading Room SC-420 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0461",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Social Work Award",
+    "answer": "Recipients of the Social Work Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0462",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Social Work Courses",
+    "answer": "Courses completed at accredited external institutions in Social Work may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-422 to Admissions."
+  },
+  {
+    "id": "FAQ_0463",
+    "category": "Campus Life",
+    "title": "Social Work Student Club Registration and Room Booking",
+    "answer": "Recognized Social Work student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-423 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0464",
+    "category": "Career Services",
+    "title": "Social Work Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Social Work co-op placement may earn 3 pass/fail academic credits by registering for COOP-424 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0465",
+    "category": "IT Services",
+    "title": "Access and Quotas for Social Work Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Social Work workloads can request an account on Node-425 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0466",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Social Work Wing",
+    "answer": "Residents assigned to the Social Work Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-426 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0467",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Social Work",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Social Work in Wellness Annex WA-427, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0468",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Social Work",
+    "answer": "Rare manuscripts and archival datasets in Social Work are housed in Special Collections Reading Room SC-428 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0469",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Nursing Award",
+    "answer": "Recipients of the Nursing Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0470",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Nursing Courses",
+    "answer": "Courses completed at accredited external institutions in Nursing may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-430 to Admissions."
+  },
+  {
+    "id": "FAQ_0471",
+    "category": "Campus Life",
+    "title": "Nursing Student Club Registration and Room Booking",
+    "answer": "Recognized Nursing student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-431 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0472",
+    "category": "Career Services",
+    "title": "Nursing Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Nursing co-op placement may earn 3 pass/fail academic credits by registering for COOP-432 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0473",
+    "category": "IT Services",
+    "title": "Access and Quotas for Nursing Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Nursing workloads can request an account on Node-433 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0474",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Nursing Wing",
+    "answer": "Residents assigned to the Nursing Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-434 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0475",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Nursing",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Nursing in Wellness Annex WA-435, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0476",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Nursing",
+    "answer": "Rare manuscripts and archival datasets in Nursing are housed in Special Collections Reading Room SC-436 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0477",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Pharmacy Award",
+    "answer": "Recipients of the Pharmacy Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0478",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Pharmacy Courses",
+    "answer": "Courses completed at accredited external institutions in Pharmacy may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-438 to Admissions."
+  },
+  {
+    "id": "FAQ_0479",
+    "category": "Campus Life",
+    "title": "Pharmacy Student Club Registration and Room Booking",
+    "answer": "Recognized Pharmacy student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-439 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0480",
+    "category": "Career Services",
+    "title": "Pharmacy Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Pharmacy co-op placement may earn 3 pass/fail academic credits by registering for COOP-440 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0481",
+    "category": "IT Services",
+    "title": "Access and Quotas for Pharmacy Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Pharmacy workloads can request an account on Node-441 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0482",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Pharmacy Wing",
+    "answer": "Residents assigned to the Pharmacy Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-442 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0483",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Pharmacy",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Pharmacy in Wellness Annex WA-443, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0484",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Pharmacy",
+    "answer": "Rare manuscripts and archival datasets in Pharmacy are housed in Special Collections Reading Room SC-444 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0485",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Veterinary Prep Award",
+    "answer": "Recipients of the Veterinary Prep Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.50 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0486",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Veterinary Prep Courses",
+    "answer": "Courses completed at accredited external institutions in Veterinary Prep may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-446 to Admissions."
+  },
+  {
+    "id": "FAQ_0487",
+    "category": "Campus Life",
+    "title": "Veterinary Prep Student Club Registration and Room Booking",
+    "answer": "Recognized Veterinary Prep student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-447 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0488",
+    "category": "Career Services",
+    "title": "Veterinary Prep Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Veterinary Prep co-op placement may earn 3 pass/fail academic credits by registering for COOP-448 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0489",
+    "category": "IT Services",
+    "title": "Access and Quotas for Veterinary Prep Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Veterinary Prep workloads can request an account on Node-449 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0490",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Veterinary Prep Wing",
+    "answer": "Residents assigned to the Veterinary Prep Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-450 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0491",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Veterinary Prep",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Veterinary Prep in Wellness Annex WA-451, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0492",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Veterinary Prep",
+    "answer": "Rare manuscripts and archival datasets in Veterinary Prep are housed in Special Collections Reading Room SC-452 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0493",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Hospitality Award",
+    "answer": "Recipients of the Hospitality Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0494",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Hospitality Courses",
+    "answer": "Courses completed at accredited external institutions in Hospitality may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-454 to Admissions."
+  },
+  {
+    "id": "FAQ_0495",
+    "category": "Campus Life",
+    "title": "Hospitality Student Club Registration and Room Booking",
+    "answer": "Recognized Hospitality student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-455 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0496",
+    "category": "Career Services",
+    "title": "Hospitality Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Hospitality co-op placement may earn 3 pass/fail academic credits by registering for COOP-456 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0497",
+    "category": "IT Services",
+    "title": "Access and Quotas for Hospitality Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Hospitality workloads can request an account on Node-457 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0498",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Hospitality Wing",
+    "answer": "Residents assigned to the Hospitality Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-458 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0499",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Hospitality",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Hospitality in Wellness Annex WA-459, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0500",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Hospitality",
+    "answer": "Rare manuscripts and archival datasets in Hospitality are housed in Special Collections Reading Room SC-460 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0501",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Actuarial Science Award",
+    "answer": "Recipients of the Actuarial Science Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0502",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Actuarial Science Courses",
+    "answer": "Courses completed at accredited external institutions in Actuarial Science may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-462 to Admissions."
+  },
+  {
+    "id": "FAQ_0503",
+    "category": "Campus Life",
+    "title": "Actuarial Science Student Club Registration and Room Booking",
+    "answer": "Recognized Actuarial Science student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-463 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0504",
+    "category": "Career Services",
+    "title": "Actuarial Science Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Actuarial Science co-op placement may earn 3 pass/fail academic credits by registering for COOP-464 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0505",
+    "category": "IT Services",
+    "title": "Access and Quotas for Actuarial Science Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Actuarial Science workloads can request an account on Node-465 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0506",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Actuarial Science Wing",
+    "answer": "Residents assigned to the Actuarial Science Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-466 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0507",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Actuarial Science",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Actuarial Science in Wellness Annex WA-467, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0508",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Actuarial Science",
+    "answer": "Rare manuscripts and archival datasets in Actuarial Science are housed in Special Collections Reading Room SC-468 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0509",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Geology Award",
+    "answer": "Recipients of the Geology Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0510",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Geology Courses",
+    "answer": "Courses completed at accredited external institutions in Geology may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-470 to Admissions."
+  },
+  {
+    "id": "FAQ_0511",
+    "category": "Campus Life",
+    "title": "Geology Student Club Registration and Room Booking",
+    "answer": "Recognized Geology student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-471 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0512",
+    "category": "Career Services",
+    "title": "Geology Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Geology co-op placement may earn 3 pass/fail academic credits by registering for COOP-472 and submitting employer evaluations."
+  },
+  {
+    "id": "FAQ_0513",
+    "category": "IT Services",
+    "title": "Access and Quotas for Geology Computing Cluster",
+    "answer": "Researchers and students needing high-memory compute for Geology workloads can request an account on Node-473 via the Research Computing Portal with faculty sponsor sign-off."
+  },
+  {
+    "id": "FAQ_0514",
+    "category": "Housing",
+    "title": "Summer Storage and Break Stay Policy for Geology Wing",
+    "answer": "Residents assigned to the Geology Wing wishing to remain on campus during Winter or Spring Break must register via Housing Form BR-474 at least 7 days prior to hall closure."
+  },
+  {
+    "id": "FAQ_0515",
+    "category": "Health Services",
+    "title": "Counseling and Wellness Workshops for Geology",
+    "answer": "The Campus Wellness Center offers confidential weekly support groups and workshops focused on Geology in Wellness Annex WA-475, free to all enrolled students."
+  },
+  {
+    "id": "FAQ_0516",
+    "category": "Library",
+    "title": "Special Collections and Archival Access for Geology",
+    "answer": "Rare manuscripts and archival datasets in Geology are housed in Special Collections Reading Room SC-476 and require a 48-hour advance appointment."
+  },
+  {
+    "id": "FAQ_0517",
+    "category": "Financial Aid",
+    "title": "Scholarship Renewal Criteria for Philosophy Award",
+    "answer": "Recipients of the Philosophy Scholarship must maintain full-time enrollment (12+ credits per term) and a minimum cumulative GPA of 3.00 evaluated every May. Failure to meet renewal criteria triggers one probationary semester."
+  },
+  {
+    "id": "FAQ_0518",
+    "category": "Academic Regulations",
+    "title": "Transfer Credit Evaluation for Philosophy Courses",
+    "answer": "Courses completed at accredited external institutions in Philosophy may transfer if the earned grade is C or higher and syllabi match 80% of university learning outcomes. Submit Form TC-478 to Admissions."
+  },
+  {
+    "id": "FAQ_0519",
+    "category": "Campus Life",
+    "title": "Philosophy Student Club Registration and Room Booking",
+    "answer": "Recognized Philosophy student organizations may reserve campus auditoriums and receive annual activity funding by submitting Form SA-479 to Student Affairs before Week 3."
+  },
+  {
+    "id": "FAQ_0520",
+    "category": "Career Services",
+    "title": "Philosophy Co-op Program Eligibility and Credit",
+    "answer": "Junior and senior students pursuing a full-time Philosophy co-op placement may earn 3 pass/fail academic credits by registering for COOP-480 and submitting employer evaluations."
+  }
+]

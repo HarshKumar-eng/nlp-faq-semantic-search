@@ -1,0 +1,1010 @@
+[
+  {
+    "query": "Form BR-378",
+    "gold_id": "FAQ_0418",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "Form SH-09",
+    "gold_id": "FAQ_0032",
+    "stratum": "entity",
+    "category": "Health Services"
+  },
+  {
+    "query": "Form SA-151",
+    "gold_id": "FAQ_0191",
+    "stratum": "entity",
+    "category": "Campus Life"
+  },
+  {
+    "query": "minimum grade for STAT250",
+    "gold_id": "FAQ_0108",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "WA-267",
+    "gold_id": "FAQ_0307",
+    "stratum": "entity",
+    "category": "Health Services"
+  },
+  {
+    "query": "FA-205 emergency loan",
+    "gold_id": "FAQ_0020",
+    "stratum": "entity",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "WA-347",
+    "gold_id": "FAQ_0387",
+    "stratum": "entity",
+    "category": "Health Services"
+  },
+  {
+    "query": "room EW-384 STAT210",
+    "gold_id": "FAQ_0107",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form BR-154",
+    "gold_id": "FAQ_0194",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "SH-112 physics lab",
+    "gold_id": "FAQ_0005",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-438",
+    "gold_id": "FAQ_0478",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "minimum grade for MATH210",
+    "gold_id": "FAQ_0044",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "room LA-375 CHEM310",
+    "gold_id": "FAQ_0060",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take ECE210 without ECE102",
+    "gold_id": "FAQ_0100",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take MATH401 without MATH310",
+    "gold_id": "FAQ_0048",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "CS101 prerequisite",
+    "gold_id": "FAQ_0001",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take ARCH340 without ARCH250",
+    "gold_id": "FAQ_0131",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take PHYS250 without PHYS210",
+    "gold_id": "FAQ_0052",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "FAFSA 003745",
+    "gold_id": "FAQ_0018",
+    "stratum": "entity",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "SC-220",
+    "gold_id": "FAQ_0260",
+    "stratum": "entity",
+    "category": "Library"
+  },
+  {
+    "query": "minimum grade for ARCH310",
+    "gold_id": "FAQ_0130",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take BUS450 without BUS401",
+    "gold_id": "FAQ_0126",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form 1098-T",
+    "gold_id": "FAQ_0016",
+    "stratum": "entity",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "CS305 prerequisite",
+    "gold_id": "FAQ_0003",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "PHYS150 prerequisite",
+    "gold_id": "FAQ_0005",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-214",
+    "gold_id": "FAQ_0254",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "minimum grade for STAT102",
+    "gold_id": "FAQ_0106",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take ECON340 without ECON250",
+    "gold_id": "FAQ_0075",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take ECE310 without ECE250",
+    "gold_id": "FAQ_0102",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "CHEM450 prerequisite",
+    "gold_id": "FAQ_0063",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "ECON210 prerequisite",
+    "gold_id": "FAQ_0007",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Hall H-01 FixIt",
+    "gold_id": "FAQ_0024",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "1098-T tax form",
+    "gold_id": "FAQ_0016",
+    "stratum": "entity",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "minimum grade for ENG102",
+    "gold_id": "FAQ_0078",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "SU-105 ID card",
+    "gold_id": "FAQ_0035",
+    "stratum": "entity",
+    "category": "Campus Life"
+  },
+  {
+    "query": "can I take ECE250 without ECE210",
+    "gold_id": "FAQ_0101",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take BIO250 without BIO210",
+    "gold_id": "FAQ_0066",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "PSY310 prerequisite",
+    "gold_id": "FAQ_0116",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form BR-354",
+    "gold_id": "FAQ_0394",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "minimum grade for ECE450",
+    "gold_id": "FAQ_0105",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "MECH102 prerequisite",
+    "gold_id": "FAQ_0092",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take MECH450 without MECH401",
+    "gold_id": "FAQ_0098",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form W-2",
+    "gold_id": "FAQ_0017",
+    "stratum": "entity",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "Form BR-346",
+    "gold_id": "FAQ_0386",
+    "stratum": "entity",
+    "category": "Housing"
+  },
+  {
+    "query": "can I take BUS102 without BUS101",
+    "gold_id": "FAQ_0120",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form AA-12",
+    "gold_id": "FAQ_0011",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "LB-102 Eduroam",
+    "gold_id": "FAQ_0028",
+    "stratum": "entity",
+    "category": "IT Services"
+  },
+  {
+    "query": "BIO105L companion lab",
+    "gold_id": "FAQ_0006",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take MATH250 without MATH210",
+    "gold_id": "FAQ_0045",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-174",
+    "gold_id": "FAQ_0214",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "what do I need before CS101",
+    "gold_id": "FAQ_0001",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Node-169",
+    "gold_id": "FAQ_0209",
+    "stratum": "entity",
+    "category": "IT Services"
+  },
+  {
+    "query": "room BC-376 MECH210",
+    "gold_id": "FAQ_0093",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "W-2 AD-110",
+    "gold_id": "FAQ_0017",
+    "stratum": "entity",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "PK-12 parking",
+    "gold_id": "FAQ_0034",
+    "stratum": "entity",
+    "category": "Campus Life"
+  },
+  {
+    "query": "WA-379",
+    "gold_id": "FAQ_0419",
+    "stratum": "entity",
+    "category": "Health Services"
+  },
+  {
+    "query": "Form TC-366",
+    "gold_id": "FAQ_0406",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take CS201 without MATH141",
+    "gold_id": "FAQ_0002",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form REG-08",
+    "gold_id": "FAQ_0012",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "minimum grade for ECON102",
+    "gold_id": "FAQ_0071",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form SA-479",
+    "gold_id": "FAQ_0519",
+    "stratum": "entity",
+    "category": "Campus Life"
+  },
+  {
+    "query": "COOP-208",
+    "gold_id": "FAQ_0248",
+    "stratum": "entity",
+    "category": "Career Services"
+  },
+  {
+    "query": "ENG401 prerequisite",
+    "gold_id": "FAQ_0083",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form EX-04",
+    "gold_id": "FAQ_0013",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take HIST310 without HIST250",
+    "gold_id": "FAQ_0088",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I take BUS210 without BUS102",
+    "gold_id": "FAQ_0121",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "GS-301 I-20",
+    "gold_id": "FAQ_0025",
+    "stratum": "entity",
+    "category": "International"
+  },
+  {
+    "query": "MATH201 prerequisite",
+    "gold_id": "FAQ_0004",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form TC-182",
+    "gold_id": "FAQ_0222",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "ARCH250 prerequisite",
+    "gold_id": "FAQ_0129",
+    "stratum": "entity",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "Form SA-279",
+    "gold_id": "FAQ_0319",
+    "stratum": "entity",
+    "category": "Campus Life"
+  },
+  {
+    "query": "emergency loan",
+    "gold_id": "FAQ_0020",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "tuition plan",
+    "gold_id": "FAQ_0014",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "drop deadline",
+    "gold_id": "FAQ_0008",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "CS101",
+    "gold_id": "FAQ_0001",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "exam conflict",
+    "gold_id": "FAQ_0013",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "STEM renewal",
+    "gold_id": "FAQ_0149",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "FAFSA",
+    "gold_id": "FAQ_0018",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "OPT timeline",
+    "gold_id": "FAQ_0027",
+    "stratum": "short",
+    "category": "International"
+  },
+  {
+    "query": "dining dollars",
+    "gold_id": "FAQ_0023",
+    "stratum": "short",
+    "category": "Housing"
+  },
+  {
+    "query": "parking permit",
+    "gold_id": "FAQ_0034",
+    "stratum": "short",
+    "category": "Campus Life"
+  },
+  {
+    "query": "lost ID",
+    "gold_id": "FAQ_0035",
+    "stratum": "short",
+    "category": "Campus Life"
+  },
+  {
+    "query": "probation",
+    "gold_id": "FAQ_0009",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "tuition refund",
+    "gold_id": "FAQ_0015",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "immunization hold",
+    "gold_id": "FAQ_0033",
+    "stratum": "short",
+    "category": "Health Services"
+  },
+  {
+    "query": "dorm repair",
+    "gold_id": "FAQ_0024",
+    "stratum": "short",
+    "category": "Housing"
+  },
+  {
+    "query": "grade appeal",
+    "gold_id": "FAQ_0011",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "dorm exemption",
+    "gold_id": "FAQ_0021",
+    "stratum": "short",
+    "category": "Housing"
+  },
+  {
+    "query": "financial hold",
+    "gold_id": "FAQ_0019",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "geology renewal",
+    "gold_id": "FAQ_0509",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "withdrawal",
+    "gold_id": "FAQ_0008",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "analytics club",
+    "gold_id": "FAQ_0191",
+    "stratum": "short",
+    "category": "Campus Life"
+  },
+  {
+    "query": "interlibrary loan",
+    "gold_id": "FAQ_0030",
+    "stratum": "short",
+    "category": "Library"
+  },
+  {
+    "query": "dorm refund",
+    "gold_id": "FAQ_0022",
+    "stratum": "short",
+    "category": "Housing"
+  },
+  {
+    "query": "CPT",
+    "gold_id": "FAQ_0026",
+    "stratum": "short",
+    "category": "International"
+  },
+  {
+    "query": "insurance waiver",
+    "gold_id": "FAQ_0032",
+    "stratum": "short",
+    "category": "Health Services"
+  },
+  {
+    "query": "aero renewal",
+    "gold_id": "FAQ_0285",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "transcript",
+    "gold_id": "FAQ_0010",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "urban club",
+    "gold_id": "FAQ_0319",
+    "stratum": "short",
+    "category": "Campus Life"
+  },
+  {
+    "query": "OPT",
+    "gold_id": "FAQ_0027",
+    "stratum": "short",
+    "category": "International"
+  },
+  {
+    "query": "phil club",
+    "gold_id": "FAQ_0519",
+    "stratum": "short",
+    "category": "Campus Life"
+  },
+  {
+    "query": "first-gen renewal",
+    "gold_id": "FAQ_0165",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "meal plan",
+    "gold_id": "FAQ_0023",
+    "stratum": "short",
+    "category": "Housing"
+  },
+  {
+    "query": "late fee",
+    "gold_id": "FAQ_0019",
+    "stratum": "short",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "book renewal",
+    "gold_id": "FAQ_0030",
+    "stratum": "short",
+    "category": "Library"
+  },
+  {
+    "query": "academic standing",
+    "gold_id": "FAQ_0009",
+    "stratum": "short",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "who do I contact when my dorm room AC is broken",
+    "gold_id": "FAQ_0024",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "how can students download Microsoft Word or engineering tools for free",
+    "gold_id": "FAQ_0029",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "how long can I keep borrowed library textbooks",
+    "gold_id": "FAQ_0030",
+    "stratum": "natural",
+    "category": "Library"
+  },
+  {
+    "query": "how do I fix my locked campus login or two factor app",
+    "gold_id": "FAQ_0028",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "how to request GPU or server access for Journalism projects",
+    "gold_id": "FAQ_0241",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "which architecture class is required before taking OS",
+    "gold_id": "FAQ_0003",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "how to request GPU or server access for Linguistics projects",
+    "gold_id": "FAQ_0353",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "how late can I switch my registered subjects",
+    "gold_id": "FAQ_0008",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "GPA needed for taking more than maximum credits",
+    "gold_id": "FAQ_0012",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "cost to print a new campus card",
+    "gold_id": "FAQ_0035",
+    "stratum": "natural",
+    "category": "Campus Life"
+  },
+  {
+    "query": "documents needed to get my F1 student visa form",
+    "gold_id": "FAQ_0025",
+    "stratum": "natural",
+    "category": "International"
+  },
+  {
+    "query": "bus schedule from commuter lot to main buildings",
+    "gold_id": "FAQ_0034",
+    "stratum": "natural",
+    "category": "Campus Life"
+  },
+  {
+    "query": "steps to request a recheck of my semester grade",
+    "gold_id": "FAQ_0011",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "university software portal access",
+    "gold_id": "FAQ_0029",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "can the university lend me money for sudden urgent expenses",
+    "gold_id": "FAQ_0020",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "can I bring in Global Studies credits earned at a community college",
+    "gold_id": "FAQ_0222",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "what calculus grade lets me enter multivariable",
+    "gold_id": "FAQ_0004",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "work permit rules for international students doing summer internships",
+    "gold_id": "FAQ_0026",
+    "stratum": "natural",
+    "category": "International"
+  },
+  {
+    "query": "how do I reserve a group discussion space in the library",
+    "gold_id": "FAQ_0031",
+    "stratum": "natural",
+    "category": "Library"
+  },
+  {
+    "query": "do I need coding background for the intro programming class",
+    "gold_id": "FAQ_0001",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "what if I have three finals on the exact same day",
+    "gold_id": "FAQ_0013",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "tax form for campus job earnings",
+    "gold_id": "FAQ_0017",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "where is the international student office for visa extensions",
+    "gold_id": "FAQ_0025",
+    "stratum": "natural",
+    "category": "International"
+  },
+  {
+    "query": "can I bring in Pharmacy credits earned at a community college",
+    "gold_id": "FAQ_0478",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "getting a research book that our campus library does not own",
+    "gold_id": "FAQ_0030",
+    "stratum": "natural",
+    "category": "Library"
+  },
+  {
+    "query": "can I bring in International Trade credits earned at a community college",
+    "gold_id": "FAQ_0382",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "what GPA keeps my Aerospace grant active next year",
+    "gold_id": "FAQ_0285",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "how do I opt out of campus medical insurance if I have my own",
+    "gold_id": "FAQ_0032",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "when will my dropped class reimbursement arrive",
+    "gold_id": "FAQ_0015",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "free confidential student counseling sessions for International Trade",
+    "gold_id": "FAQ_0387",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "what should I do if I lose my university identity badge",
+    "gold_id": "FAQ_0035",
+    "stratum": "natural",
+    "category": "Campus Life"
+  },
+  {
+    "query": "how do I get permission to take extra credits beyond 18",
+    "gold_id": "FAQ_0012",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "introductory economics classes needed before intermediate macro",
+    "gold_id": "FAQ_0007",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "what GPA keeps my Ethics and Law grant active next year",
+    "gold_id": "FAQ_0405",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "what GPA keeps my Music Production grant active next year",
+    "gold_id": "FAQ_0421",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "IRS education credit document availability",
+    "gold_id": "FAQ_0016",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "cost and delivery time for electronic grade records",
+    "gold_id": "FAQ_0010",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "free confidential student counseling sessions for Supply Chain",
+    "gold_id": "FAQ_0307",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "can I bring in Environmental credits earned at a community college",
+    "gold_id": "FAQ_0254",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can students stay in International Trade dorms over winter vacation",
+    "gold_id": "FAQ_0386",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "where is the quietest place to study on campus",
+    "gold_id": "FAQ_0031",
+    "stratum": "natural",
+    "category": "Library"
+  },
+  {
+    "query": "do leftover campus dining credits carry over to next semester",
+    "gold_id": "FAQ_0023",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "can F1 visa holders work off campus during degree",
+    "gold_id": "FAQ_0026",
+    "stratum": "natural",
+    "category": "International"
+  },
+  {
+    "query": "deadline to waive student health plan charges",
+    "gold_id": "FAQ_0032",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "what grade point average triggers academic warning or suspension",
+    "gold_id": "FAQ_0009",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can I split my semester fee into monthly payments",
+    "gold_id": "FAQ_0014",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "can I bring in Robotics credits earned at a community college",
+    "gold_id": "FAQ_0214",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "penalty for moving out of the residence hall mid semester",
+    "gold_id": "FAQ_0022",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "can I bring in Digital Humanities credits earned at a community college",
+    "gold_id": "FAQ_0294",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "minimum grade needed to advance to data structures",
+    "gold_id": "FAQ_0002",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "getting university credit for a paid Public Policy work term",
+    "gold_id": "FAQ_0248",
+    "stratum": "natural",
+    "category": "Career Services"
+  },
+  {
+    "query": "where to submit vaccination proof before orientation",
+    "gold_id": "FAQ_0033",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "short term zero interest cash assistance for students",
+    "gold_id": "FAQ_0020",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "how much and where do I buy a car pass for campus",
+    "gold_id": "FAQ_0034",
+    "stratum": "natural",
+    "category": "Campus Life"
+  },
+  {
+    "query": "why am I blocked from registering due to unpaid balance",
+    "gold_id": "FAQ_0019",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "can I move an overlapping final test",
+    "gold_id": "FAQ_0013",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  },
+  {
+    "query": "can students stay in Data Analytics dorms over winter vacation",
+    "gold_id": "FAQ_0194",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "free confidential student counseling sessions for Graphic Design",
+    "gold_id": "FAQ_0419",
+    "stratum": "natural",
+    "category": "Health Services"
+  },
+  {
+    "query": "penalty for missing the fee payment deadline",
+    "gold_id": "FAQ_0019",
+    "stratum": "natural",
+    "category": "Financial Aid"
+  },
+  {
+    "query": "can students stay in Digital Humanities dorms over winter vacation",
+    "gold_id": "FAQ_0298",
+    "stratum": "natural",
+    "category": "Housing"
+  },
+  {
+    "query": "connecting laptop to university wireless network",
+    "gold_id": "FAQ_0028",
+    "stratum": "natural",
+    "category": "IT Services"
+  },
+  {
+    "query": "can I bring in Social Work credits earned at a community college",
+    "gold_id": "FAQ_0462",
+    "stratum": "natural",
+    "category": "Academic Regulations"
+  }
+]
